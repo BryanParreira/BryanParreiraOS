@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hodor: a security system that feels good to use</title>
-<meta name="description" content="Hodor is a free Linux system for security work and everyday use. Fast, private and easy to install.">
+<meta name="description" content="Hodor is a free Linux system for security work and everyday use. 75 security tools, a private mode and a safe place to practise.">
 <meta name="theme-color" content="#08090b">
 <meta property="og:title" content="Hodor">
 <meta property="og:description" content="A free Linux system for security work and everyday use.">
-<meta property="og:image" content="img/desktop.jpg">
+<meta property="og:image" content="https://bryanparreira.com/hodor/img/desktop.jpg">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -16,7 +16,7 @@
 <header class="hero">
   <nav>
     <a class="mark" href="#top"><img src="img/icon.png" alt="" width="34" height="34">Hodor</a>
-    <span><a href="#inside">What's inside</a><a href="#install">How to install</a><a class="get" href="#download">Download</a></span>
+    <span><a href="#apps">Apps</a><a href="#tools">Security tools</a><a href="#privacy">Privacy</a><a href="guide.html" class="keepit">Guide</a><a class="keepit" href="#download">Download</a></span>
   </nav>
   <div class="lead" id="top">
     <h1>Hodor</h1>
@@ -29,7 +29,7 @@
 <main>
 <section id="download">
   <h2>Choose your computer</h2>
-  <p class="under">Each one gets its own file. New versions show up here by themselves.</p>
+  <p class="under">Each one gets its own file. New to this? <a href="guide.html">The guide</a> takes you through it step by step.</p>
   <div class="files">
     <article data-kind="arm64">
       <h3>Mac with an Apple chip</h3>
@@ -51,36 +51,191 @@
 </section>
 
 <section id="inside">
-  <figure class="wide"><img src="img/desktop.jpg" alt="Hodor's desktop with the steel wolf and the dock" width="1800" height="1130" loading="lazy"></figure>
-  <div class="pair">
-    <div><h2>Practise on real targets</h2><p>The Practice Lab starts three broken servers inside your own computer, closed off from the internet. There are 13 challenges, with hints when you get stuck and an explanation once you solve one.</p></div>
-    <figure><img src="img/lab.jpg" alt="The Practice Lab next to an Nmap scan" width="1800" height="970" loading="lazy"></figure>
+  <figure class="wide"><img src="img/desktop.jpg" alt="Hodor's desktop with the steel wolf and the dock" width="2000" height="1250"></figure>
+  <div class="facts">
+    <p><b>75</b> security tools, each with a plain explanation</p>
+    <p><b>13</b> challenges to learn on, inside your own computer</p>
+    <p><b>4 GB</b> of memory is enough to run it smoothly</p>
+    <p><b>1</b> command updates the system and every app</p>
   </div>
-  <div class="pair flip">
-    <div><h2>Your tools, one click away</h2><p>Nmap and Wireshark are ready to use. Burp Suite, ZAP, Metasploit and Ghidra come straight from the people who make them when you ask for them.</p></div>
-    <figure><img src="img/tools.jpg" alt="The Security page with its tools" width="1800" height="1131" loading="lazy"></figure>
+</section>
+
+<section id="apps">
+  <h2>The apps you need, and no filler</h2>
+  <p class="under">Everyday things are ready from the first start. Anything else is one command away, from Debian or Flathub.</p>
+  <ul class="apps">
+    <li><img src="logos/files.png" alt="" width="64" height="64" loading="lazy"><b>Files</b><p>Your folders and drives</p></li>
+    <li><img src="logos/tor.png" alt="" width="64" height="64" loading="lazy"><b>Tor Browser</b><p>The private browser, one click to get</p></li>
+    <li><img src="logos/firefox.png" alt="" width="64" height="64" loading="lazy"><b>Firefox</b><p>With an ad blocker already on</p></li>
+    <li><img src="logos/terminal.png" alt="" width="64" height="64" loading="lazy"><b>Terminal</b><p>Colours, tabs and suggestions</p></li>
+    <li><img src="logos/keepassxc.png" alt="" width="64" height="64" loading="lazy"><b>KeePassXC</b><p>Keeps your passwords locked</p></li>
+    <li><img src="logos/editor.png" alt="" width="64" height="64" loading="lazy"><b>Text Editor</b><p>Notes and simple files</p></li>
+    <li><img src="logos/settings.png" alt="" width="64" height="64" loading="lazy"><b>Settings</b><p>Everything in one place</p></li>
+    <li><img src="logos/lab.png" alt="" width="64" height="64" loading="lazy"><b>Practice Lab</b><p>Safe targets to learn on</p></li>
+    <li><img src="logos/papers.png" alt="" width="64" height="64" loading="lazy"><b>Documents</b><p>Opens PDF files</p></li>
+    <li><img src="logos/loupe.png" alt="" width="64" height="64" loading="lazy"><b>Pictures</b><p>Shows your photos</p></li>
+    <li><img src="logos/showtime.png" alt="" width="64" height="64" loading="lazy"><b>Video Player</b><p>Plays films and clips</p></li>
+    <li><img src="logos/calculator.png" alt="" width="64" height="64" loading="lazy"><b>Calculator</b><p>Simple and scientific</p></li>
+    <li><img src="logos/cleaner.png" alt="" width="64" height="64" loading="lazy"><b>Metadata Cleaner</b><p>Removes hidden details from photos</p></li>
+    <li><img src="logos/disks.png" alt="" width="64" height="64" loading="lazy"><b>Disks</b><p>Drives and USB sticks</p></li>
+    <li><img src="logos/monitor.png" alt="" width="64" height="64" loading="lazy"><b>Monitor</b><p>What uses your computer</p></li>
+    <li><img src="logos/btop.png" alt="" width="64" height="64" loading="lazy"><b>btop</b><p>The same, in the terminal</p></li>
+  </ul>
+  <figure class="wide gap"><img src="img/apps.jpg" alt="The apps page with its search field" width="1800" height="1125" loading="lazy"></figure>
+</section>
+
+<section id="tools">
+  <h2>75 security tools, explained</h2>
+  <p class="under">Every tool says in one sentence what it does, and shows an example to start from. A few big ones, such as Burp Suite and Metasploit, come straight from their makers when you ask for them.</p>
+  <div class="kinds"><a href="#tools-web">Websites</a><a href="#tools-net">Networks</a><a href="#tools-info">Finding information</a><a href="#tools-break">Breaking in</a><a href="#tools-pass">Passwords</a><a href="#tools-wifi">Wi-Fi</a><a href="#tools-code">Taking programs apart</a><a href="#tools-files">Files and evidence</a><a href="#tools-shield">Protecting this computer</a></div>
+  <div class="all">
+    <div class="group" id="tools-web"><h3>Websites</h3><ul>
+      <li><img src="logos/burp.png" alt="" width="40" height="40" loading="lazy"><div><b>Burp Suite</b><i>One click to get</i><p>Shows and changes what a website sends</p></div></li>
+      <li><img src="logos/zap.png" alt="" width="40" height="40" loading="lazy"><div><b>ZAP</b><i>One click to get</i><p>Finds weak spots in a website by itself</p></div></li>
+      <li><img src="logos/sqlmap.png" alt="" width="40" height="40" loading="lazy"><div><b>sqlmap</b><p>Tests whether a page lets strangers into its database</p></div></li>
+      <li><img src="logos/whatweb.png" alt="" width="40" height="40" loading="lazy"><div><b>WhatWeb</b><p>Shows what a website is built with</p></div></li>
+      <li><img src="logos/wafw00f.png" alt="" width="40" height="40" loading="lazy"><div><b>WafW00f</b><p>Shows which firewall protects a website</p></div></li>
+      <li><img src="logos/ffuf.png" alt="" width="40" height="40" loading="lazy"><div><b>ffuf</b><p>Finds hidden pages, very fast</p></div></li>
+      <li><img src="logos/gobuster.png" alt="" width="40" height="40" loading="lazy"><div><b>Gobuster</b><p>Finds hidden folders and names</p></div></li>
+      <li><img src="logos/dirsearch.png" alt="" width="40" height="40" loading="lazy"><div><b>dirsearch</b><p>Finds hidden files on a website</p></div></li>
+      <li><img src="logos/wfuzz.png" alt="" width="40" height="40" loading="lazy"><div><b>Wfuzz</b><p>Tries many inputs on a page</p></div></li>
+      <li><img src="logos/group-web.png" alt="" width="40" height="40" loading="lazy"><div><b>testssl.sh</b><p>Checks how well a site&#x27;s encryption is set up</p></div></li>
+      <li><img src="logos/sslscan.png" alt="" width="40" height="40" loading="lazy"><div><b>SSLScan</b><p>Lists the encryption a server accepts</p></div></li>
+    </ul></div>
+    <div class="group" id="tools-net"><h3>Networks</h3><ul>
+      <li><img src="logos/nmap.png" alt="" width="40" height="40" loading="lazy"><div><b>Nmap</b><p>Finds devices and their open doors</p></div></li>
+      <li><img src="logos/wireshark.png" alt="" width="40" height="40" loading="lazy"><div><b>Wireshark</b><p>Watches everything that crosses the network</p></div></li>
+      <li><img src="logos/masscan.png" alt="" width="40" height="40" loading="lazy"><div><b>Masscan</b><p>Scans very large networks</p></div></li>
+      <li><img src="logos/arp-scan.png" alt="" width="40" height="40" loading="lazy"><div><b>arp-scan</b><p>Lists every device on your network</p></div></li>
+      <li><img src="logos/netdiscover.png" alt="" width="40" height="40" loading="lazy"><div><b>Netdiscover</b><p>Finds devices as they speak</p></div></li>
+      <li><img src="logos/tcpdump.png" alt="" width="40" height="40" loading="lazy"><div><b>tcpdump</b><p>Records network traffic</p></div></li>
+      <li><img src="logos/bettercap.png" alt="" width="40" height="40" loading="lazy"><div><b>bettercap</b><p>Tests a network against someone in the middle</p></div></li>
+      <li><img src="logos/ettercap.png" alt="" width="40" height="40" loading="lazy"><div><b>Ettercap</b><p>Watches and tests connections on a local network</p></div></li>
+      <li><img src="logos/group-net.png" alt="" width="40" height="40" loading="lazy"><div><b>NetHogs</b><p>Shows which program uses the internet</p></div></li>
+      <li><img src="logos/group-net.png" alt="" width="40" height="40" loading="lazy"><div><b>iftop</b><p>Shows the busiest connections</p></div></li>
+      <li><img src="logos/ncat.png" alt="" width="40" height="40" loading="lazy"><div><b>Ncat</b><p>Opens and answers connections by hand</p></div></li>
+      <li><img src="logos/hping3.png" alt="" width="40" height="40" loading="lazy"><div><b>hping3</b><p>Sends hand-made packets</p></div></li>
+      <li><img src="logos/scapy.png" alt="" width="40" height="40" loading="lazy"><div><b>Scapy</b><p>Builds any packet you can think of</p></div></li>
+      <li><img src="logos/smbclient.png" alt="" width="40" height="40" loading="lazy"><div><b>smbclient</b><p>Opens Windows shared folders</p></div></li>
+      <li><img src="logos/smbmap.png" alt="" width="40" height="40" loading="lazy"><div><b>SMBMap</b><p>Shows what a Windows share lets you do</p></div></li>
+      <li><img src="logos/group-net.png" alt="" width="40" height="40" loading="lazy"><div><b>snmpwalk</b><p>Reads the settings of printers and routers</p></div></li>
+      <li><img src="logos/impacket-secretsdump.png" alt="" width="40" height="40" loading="lazy"><div><b>Impacket</b><p>Tools for testing Windows networks</p></div></li>
+    </ul></div>
+    <div class="group" id="tools-info"><h3>Finding information</h3><ul>
+      <li><img src="logos/group-info.png" alt="" width="40" height="40" loading="lazy"><div><b>whois</b><p>Shows who owns a name on the internet</p></div></li>
+      <li><img src="logos/group-info.png" alt="" width="40" height="40" loading="lazy"><div><b>dig</b><p>Asks name servers</p></div></li>
+      <li><img src="logos/dnsrecon.png" alt="" width="40" height="40" loading="lazy"><div><b>DNSRecon</b><p>Lists the names a domain uses</p></div></li>
+      <li><img src="logos/dnsenum.png" alt="" width="40" height="40" loading="lazy"><div><b>dnsenum</b><p>Finds the servers behind a domain</p></div></li>
+      <li><img src="logos/fierce.png" alt="" width="40" height="40" loading="lazy"><div><b>Fierce</b><p>Finds computers next to a domain</p></div></li>
+      <li><img src="logos/mtr.png" alt="" width="40" height="40" loading="lazy"><div><b>mtr</b><p>Shows the way to another computer, live</p></div></li>
+      <li><img src="logos/sherlock.png" alt="" width="40" height="40" loading="lazy"><div><b>Sherlock</b><i>One click to get</i><p>Finds where a user name is used</p></div></li>
+      <li><img src="logos/recon-ng.png" alt="" width="40" height="40" loading="lazy"><div><b>Recon-ng</b><i>One click to get</i><p>Collects public information, step by step</p></div></li>
+    </ul></div>
+    <div class="group" id="tools-break"><h3>Breaking in</h3><ul>
+      <li><img src="logos/metasploit.png" alt="" width="40" height="40" loading="lazy"><div><b>Metasploit</b><i>One click to get</i><p>The best known collection of tested attacks</p></div></li>
+      <li><img src="logos/hydra.png" alt="" width="40" height="40" loading="lazy"><div><b>Hydra</b><p>Tries passwords against a login</p></div></li>
+      <li><img src="logos/medusa.png" alt="" width="40" height="40" loading="lazy"><div><b>Medusa</b><p>Tries passwords on many computers at once</p></div></li>
+      <li><img src="logos/ncrack.png" alt="" width="40" height="40" loading="lazy"><div><b>Ncrack</b><p>Checks a network for weak passwords</p></div></li>
+      <li><img src="logos/proxychains4.png" alt="" width="40" height="40" loading="lazy"><div><b>ProxyChains</b><p>Sends any program through Tor or a proxy</p></div></li>
+    </ul></div>
+    <div class="group" id="tools-pass"><h3>Passwords</h3><ul>
+      <li><img src="logos/john.png" alt="" width="40" height="40" loading="lazy"><div><b>John the Ripper</b><p>Recovers passwords from their fingerprints</p></div></li>
+      <li><img src="logos/hashcat.png" alt="" width="40" height="40" loading="lazy"><div><b>hashcat</b><p>Recovers passwords, very fast</p></div></li>
+      <li><img src="logos/hashid.png" alt="" width="40" height="40" loading="lazy"><div><b>hashID</b><p>Says what kind of fingerprint this is</p></div></li>
+      <li><img src="logos/crunch.png" alt="" width="40" height="40" loading="lazy"><div><b>Crunch</b><p>Makes lists of words to try</p></div></li>
+      <li><img src="logos/cewl.png" alt="" width="40" height="40" loading="lazy"><div><b>CeWL</b><p>Makes a word list from a website</p></div></li>
+      <li><img src="logos/group-pass.png" alt="" width="40" height="40" loading="lazy"><div><b>fcrackzip</b><p>Recovers the password of a zip file</p></div></li>
+      <li><img src="logos/group-pass.png" alt="" width="40" height="40" loading="lazy"><div><b>PDFCrack</b><p>Recovers the password of a PDF</p></div></li>
+    </ul></div>
+    <div class="group" id="tools-wifi"><h3>Wi-Fi</h3><ul>
+      <li><img src="logos/aircrack-ng.png" alt="" width="40" height="40" loading="lazy"><div><b>Aircrack-ng</b><p>Tests how strong a Wi-Fi password is</p></div></li>
+      <li><img src="logos/reaver.png" alt="" width="40" height="40" loading="lazy"><div><b>Reaver</b><p>Tests the push-button login of a router</p></div></li>
+      <li><img src="logos/group-wifi.png" alt="" width="40" height="40" loading="lazy"><div><b>hcxtools</b><p>Turns Wi-Fi recordings into something to test</p></div></li>
+      <li><img src="logos/wifite.png" alt="" width="40" height="40" loading="lazy"><div><b>Wifite</b><i>One click to get</i><p>Does the Wi-Fi tests for you, one after another</p></div></li>
+    </ul></div>
+    <div class="group" id="tools-code"><h3>Taking programs apart</h3><ul>
+      <li><img src="logos/ghidra.png" alt="" width="40" height="40" loading="lazy"><div><b>Ghidra</b><i>One click to get</i><p>Turns a program back into readable code</p></div></li>
+      <li><img src="logos/gdb.png" alt="" width="40" height="40" loading="lazy"><div><b>GDB</b><p>Runs a program step by step</p></div></li>
+      <li><img src="logos/group-code.png" alt="" width="40" height="40" loading="lazy"><div><b>strace</b><p>Shows what a program asks the system for</p></div></li>
+      <li><img src="logos/group-code.png" alt="" width="40" height="40" loading="lazy"><div><b>ltrace</b><p>Shows which library functions a program uses</p></div></li>
+      <li><img src="logos/group-code.png" alt="" width="40" height="40" loading="lazy"><div><b>checksec</b><p>Shows how well a program is protected</p></div></li>
+      <li><img src="logos/binwalk.png" alt="" width="40" height="40" loading="lazy"><div><b>Binwalk</b><p>Finds files hidden inside other files</p></div></li>
+      <li><img src="logos/group-code.png" alt="" width="40" height="40" loading="lazy"><div><b>ROPgadget</b><p>Finds reusable pieces of code in a program</p></div></li>
+      <li><img src="logos/ghex.png" alt="" width="40" height="40" loading="lazy"><div><b>GHex</b><p>Shows and changes the raw bytes of a file</p></div></li>
+      <li><img src="logos/apktool.png" alt="" width="40" height="40" loading="lazy"><div><b>Apktool</b><i>One click to get</i><p>Opens up Android apps</p></div></li>
+    </ul></div>
+    <div class="group" id="tools-files"><h3>Files and evidence</h3><ul>
+      <li><img src="logos/group-files.png" alt="" width="40" height="40" loading="lazy"><div><b>ExifTool</b><p>Reads what a photo or file says about you</p></div></li>
+      <li><img src="logos/steghide.png" alt="" width="40" height="40" loading="lazy"><div><b>Steghide</b><p>Hides a message in a picture, or finds one</p></div></li>
+      <li><img src="logos/foremost.png" alt="" width="40" height="40" loading="lazy"><div><b>Foremost</b><p>Brings deleted files back from a disk image</p></div></li>
+      <li><img src="logos/photorec.png" alt="" width="40" height="40" loading="lazy"><div><b>PhotoRec</b><p>Brings deleted photos back</p></div></li>
+      <li><img src="logos/fls.png" alt="" width="40" height="40" loading="lazy"><div><b>The Sleuth Kit</b><p>Lists files in a disk image, deleted ones too</p></div></li>
+      <li><img src="logos/autopsy.png" alt="" width="40" height="40" loading="lazy"><div><b>Autopsy</b><p>Looks through a disk image in the browser</p></div></li>
+      <li><img src="logos/dbbrowser.png" alt="" width="40" height="40" loading="lazy"><div><b>DB Browser</b><p>Opens the databases apps keep</p></div></li>
+      <li><img src="logos/yara.png" alt="" width="40" height="40" loading="lazy"><div><b>YARA</b><p>Finds files that match a description</p></div></li>
+    </ul></div>
+    <div class="group" id="tools-shield"><h3>Protecting this computer</h3><ul>
+      <li><img src="img/icon.png" alt="" width="40" height="40" loading="lazy"><div><b>Security check</b><p>Is this computer protected?</p></div></li>
+      <li><img src="logos/lynis.png" alt="" width="40" height="40" loading="lazy"><div><b>Lynis</b><p>Checks the whole system and gives advice</p></div></li>
+      <li><img src="logos/clamscan.png" alt="" width="40" height="40" loading="lazy"><div><b>ClamAV</b><p>Looks for viruses in files</p></div></li>
+      <li><img src="logos/rkhunter.png" alt="" width="40" height="40" loading="lazy"><div><b>rkhunter</b><p>Looks for hidden intruders</p></div></li>
+      <li><img src="logos/group-shield.png" alt="" width="40" height="40" loading="lazy"><div><b>debsums</b><p>Checks that system files were not changed</p></div></li>
+      <li><img src="logos/wg.png" alt="" width="40" height="40" loading="lazy"><div><b>WireGuard</b><p>A fast and modern VPN</p></div></li>
+    </ul></div>
   </div>
-  <div class="pair">
-    <div><h2>Go private from the top bar</h2><p>One switch sends every app through Tor, or takes the whole computer offline. A red light shows when something uses your microphone, camera or screen.</p></div>
-    <figure><img src="img/private.jpg" alt="The privacy switch: Normal, Private and Offline" width="720" height="450" loading="lazy"></figure>
+</section>
+
+<section id="lab">
+  <div class="pair first">
+    <div><h2>Practise on real targets</h2><p>The Practice Lab starts broken servers inside your own computer, closed off from the internet. Pick one of 13 challenges, open the tool it suggests, and find the answer.</p><p>You get hints when you are stuck, and an explanation of how to fix the problem once you solve it.</p></div>
+    <figure><img src="img/lab.jpg" alt="The Practice Lab next to an Nmap scan" width="1800" height="956" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="privacy">
+  <div class="pair flip first">
+    <div><h2>Go private from the top bar</h2><p>One switch sends every app through Tor, or takes the whole computer offline. It stays the way you set it, even after a restart.</p></div>
+    <figure><img src="img/private.jpg" alt="The privacy switch: Normal, Private and Offline" width="1300" height="870" loading="lazy"></figure>
+  </div>
+  <div class="safe">
+    <div><h3>Open safely</h3><p>Open a file you do not trust in a sealed window. It has no internet and cannot see your other files. What it does is erased when you close it.</p></div>
+    <div><h3>Who is watching</h3><p>A red light in the top bar shows when something uses your camera, microphone or screen.</p></div>
+    <div><h3>Ghost mode</h3><p>Start Hodor without installing it. Everything goes through Tor, and nothing is saved when you shut down.</p></div>
+    <div><h3>Encrypted disk</h3><p>One switch during the install locks the whole disk with a passphrase only you know.</p></div>
+    <div><h3>Protected from the start</h3><p>The firewall is on, apps are kept within limits, and security updates install by themselves.</p></div>
+    <div><h3>Go back in time</h3><p>Hodor saves a restore point around every change to its apps. If an update goes wrong, return to an earlier day.</p></div>
+  </div>
+</section>
+
+<section id="terminal">
+  <div class="pair first">
+    <div><h2>A terminal that helps you</h2><p>Colours for the tools you use most, suggestions while you type, tabs and split views. One short command does the everyday things.</p>
+      <dl><dt>hodor install gimp</dt><dd>gets an app</dd><dt>hodor update</dt><dd>updates everything</dd><dt>hodor tools</dt><dd>explains every tool</dd><dt>hodor check</dt><dd>checks your protection</dd></dl></div>
+    <figure><img src="img/terminal.jpg" alt="The terminal showing the security check" width="1600" height="1083" loading="lazy"></figure>
   </div>
 </section>
 
 <section id="install">
   <h2>Install it in a virtual machine</h2>
-  <p class="under">Hodor runs in a window next to your other apps. A Mac with an Apple chip always needs this, because it cannot start Linux from a USB stick.</p>
+  <p class="under">Hodor runs in a window next to your other apps. A Mac with an Apple chip always needs this, because it cannot start Hodor from a USB stick.</p>
   <ol>
-    <li><h3>Download Hodor</h3><p>Click Download above. You get one file. Leave 20 GB or more free for Hodor itself.</p></li>
-    <li><h3>Open your virtual machine app</h3><p>Use the one you like: <a href="https://mac.getutm.app">UTM</a>, VMware Fusion, Parallels, VirtualBox or <a href="https://github.com/BryanParreira/Orbit/releases">Orbit</a>. UTM is free.</p></li>
-    <li><h3>Make a new machine</h3><p>Choose Linux (Debian if it asks), and pick the file you downloaded. Give it 4 GB of memory or more.</p></li>
-    <li><h3>Follow three short pages</h3><p>Keyboard and Wi-Fi, your name and password, and the disk. Then restart, and you are in.</p></li>
+    <li><h3>Download Hodor</h3><p>Click Download above. You get one file. Keep 25 GB or more free on your computer.</p></li>
+    <li><h3>Open your virtual machine app</h3><p>Use the one you like: <a href="https://mac.getutm.app">UTM</a>, VMware, Parallels, VirtualBox or <a href="https://github.com/BryanParreira/Orbit/releases">Orbit</a>. UTM is free.</p></li>
+    <li><h3>Make a new machine</h3><p>Choose Linux (Debian if it asks), and pick the file you downloaded. Give it 4 GB of memory.</p></li>
+    <li><h3>Follow three short pages</h3><p>Keyboard and internet, your name and password, and the disk. Then restart, and you are in.</p></li>
   </ol>
-  <p class="keep">After that, Hodor updates itself from the inside. Run <code>hodor update</code> in the terminal.</p>
+</section>
+
+<section class="last">
+  <h2>Need more detail?</h2>
+  <p class="under">The guide has the steps for each virtual machine app, the keyboard shortcuts, every command, and answers for when something does not work.</p>
+  <a class="go" href="guide.html">Read the guide</a>
 </section>
 </main>
 
 <footer>
   <p>Made by <a href="/">Bryan Parreira</a>. Built on <a href="https://www.debian.org">Debian</a>, whose source code is at <a href="https://sources.debian.org">sources.debian.org</a>. Hodor is not part of Debian. Only test computers that are yours, or that you may test.</p>
+  <p>App and tool names and logos belong to their makers. Many tool icons are drawn by <a href="https://gitlab.com/kalilinux/packages/kali-menu">Kali Linux</a> and used under GPL 3.</p>
 </footer>
 <script src="downloads.js"></script>
 </body>
