@@ -460,7 +460,7 @@ export const APPS: AppProject[] = [
         page: '/hodor/',
         platforms: ['mac'],
         requirements:
-            'A Mac with Apple silicon, macOS 26+ and Orbit. 4 GB of memory for the machine and 20 GB of disk space. Intel, AMD and Raspberry Pi versions come later.',
+            'A Mac with Apple silicon and any virtual machine app. 4 GB of memory for the machine and 20 GB of disk space. Intel, AMD and Raspberry Pi versions come later.',
         price: 'Free',
         intro: 'My own Linux system, for learning and doing security and for everyday use. Based on Debian 13, with its own desktop, installer, updates and look.',
         overview: [
@@ -522,9 +522,8 @@ export const APPS: AppProject[] = [
             },
         ],
         installSteps: [
-            'Install Orbit on your Mac.',
             'Open the Hodor page and click Download.',
-            'In Orbit, choose New Machine, then Hodor, and pick the file.',
+            'In your virtual machine app, make a new Linux machine and pick the file.',
             'Follow the three setup pages and restart.',
         ],
         notes: [
