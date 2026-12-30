@@ -40,6 +40,8 @@ export interface AppProject {
     repo?: string;
     // Has its own page on this site with the downloads, instead of `repo`
     page?: string;
+    // A whole operating system, not an app: listed on its own
+    os?: boolean;
     platforms: Platform[];
     // Platforms whose builds are still in preview
     previewPlatforms?: Platform[];
@@ -455,14 +457,15 @@ export const APPS: AppProject[] = [
     {
         slug: 'Hodor',
         name: 'Hodor',
-        tagline: 'A Security System That Feels Good to Use',
+        tagline: 'My Own Operating System for Security',
         icon: hodorIcon,
         page: '/hodor/',
+        os: true,
         platforms: ['mac'],
         requirements:
-            'A Mac with Apple silicon and any virtual machine app. 4 GB of memory for the machine and 20 GB of disk space. Intel, AMD and Raspberry Pi versions come later.',
+            '4 GB of memory and 20 GB of disk space. The first version is for Macs with Apple silicon, in a virtual machine. Intel, AMD and Raspberry Pi versions come later.',
         price: 'Free',
-        intro: 'My own Linux system, for learning and doing security and for everyday use. Based on Debian 13, with its own desktop, installer, updates and look.',
+        intro: 'A complete operating system that I build myself, for learning and doing security and for everyday use. It is based on Debian Linux, with its own desktop, installer, updates and look.',
         overview: [
             'Security systems are often powerful and unpleasant to live in. Hodor puts the tools, a private mode and a place to practise into a fast, quiet desktop where everything works with the mouse.',
             'Setup is three short pages: keyboard and Wi-Fi, your account, and the disk, with encryption as one switch. After that Hodor updates itself from its own signed channel, and restore points let you go back if something breaks.',
@@ -523,7 +526,7 @@ export const APPS: AppProject[] = [
         ],
         installSteps: [
             'Open the Hodor page and click Download.',
-            'In your virtual machine app, make a new Linux machine and pick the file.',
+            'Make a new Linux virtual machine and start it with that file.',
             'Follow the three setup pages and restart.',
         ],
         notes: [

@@ -143,8 +143,7 @@ const DownloadPanel: React.FC<DownloadPanelProps> = ({ app }) => {
             </div>
             {visitorPlatform === 'mobile' && (
                 <p style={styles.notice}>
-                    {app.name} is a desktop app. Open this page on your computer
-                    to install it.
+                    {app.name} is {app.os ? 'an operating system' : 'a desktop app'}. Open this page on your computer to install it.
                 </p>
             )}
             {visitorPlatform !== 'mobile' &&

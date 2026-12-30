@@ -60,7 +60,9 @@ const AppCard: React.FC<{ app: AppProject }> = ({ app }) => {
             </div>
             <h4 style={styles.tagline}>{app.tagline}</h4>
             <p style={styles.platforms}>
-                {app.platforms.map(platformLabel).join(' · ')}
+                {app.os
+                    ? 'Operating system · based on Debian Linux'
+                    : app.platforms.map(platformLabel).join(' · ')}
             </p>
             <div style={styles.spacer} />
             <div style={styles.cardButtons}>
@@ -161,16 +163,27 @@ const Projects: React.FC<ProjectsProps> = (props) => {
             <h3>& Hobbies</h3>
             <br />
             <p>
-                Here's what I've been building: my own desktop apps and the
-                platforms I help build at Grovic Data.
+                Here's what I've been building: my own operating
+                system, my own desktop apps and the platforms I help build at
+                Grovic Data.
                 Click any project to see screenshots and how it works.
             </p>
+            <h4 className="section-label">Operating System</h4>
+            <p style={styles.sectionIntro}>
+                Not an app: a whole system you install and start a computer
+                with.
+            </p>
+            <div className="app-grid">
+                {APPS.filter((app) => app.os).map((app) => (
+                    <AppCard key={app.slug} app={app} />
+                ))}
+            </div>
             <h4 className="section-label">Apps</h4>
             <p style={styles.sectionIntro}>
                 Each one runs entirely on your own machine, no account needed.
             </p>
             <div className="app-grid">
-                {APPS.map((app) => (
+                {APPS.filter((app) => !app.os).map((app) => (
                     <AppCard key={app.slug} app={app} />
                 ))}
             </div>

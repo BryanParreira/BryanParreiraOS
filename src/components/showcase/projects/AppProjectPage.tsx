@@ -48,7 +48,12 @@ const AppProjectPage: React.FC<AppProjectPageProps> = ({ app }) => {
                     <h1>{app.name}</h1>
                     <h3>{app.tagline}</h3>
                     <div style={styles.badges}>
-                        {app.platforms.map((platform) => (
+                        {app.os && (
+                            <span className="platform-badge">
+                                Operating system
+                            </span>
+                        )}
+                        {!app.os && app.platforms.map((platform) => (
                             <span key={platform} className="platform-badge">
                                 {platformLabel(platform)}
                                 {app.previewPlatforms?.includes(platform) &&
