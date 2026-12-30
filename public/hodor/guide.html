@@ -24,6 +24,7 @@
   <a href="#need">What you need</a>
   <a href="#vm">Install in a virtual machine</a>
   <a href="#pc">Install on a PC</a>
+  <a href="#live">Start from a USB stick</a>
   <a href="#pi">Install on a Raspberry Pi</a>
   <a href="#setup">The three setup pages</a>
   <a href="#way">Find your way</a>
@@ -107,6 +108,18 @@
     <li>If you like it, restart and choose <b>Install Hodor</b>.</li>
   </ol>
   <p class="note">Hodor has not been tried on a real PC yet, only in virtual machines. Start with Try, and do not begin with a computer you depend on.</p>
+</section>
+
+<section id="live">
+  <h2>Start from a USB stick</h2>
+  <p>You can use Hodor without installing it, on a computer with an Intel or AMD processor. Your disk is left alone.</p>
+  <ol class="steps">
+    <li>Write the Hodor file to an empty USB stick of 4 GB or more with <a href="https://etcher.balena.io">balenaEtcher</a>. This erases the stick.</li>
+    <li>Restart the computer with the stick in it, and open the boot menu. The key is often F12, F10 or Esc.</li>
+    <li>Choose <b>Try Hodor without installing</b> to look around, or <b>Ghost mode</b> to send everything through Tor.</li>
+  </ol>
+  <p>Both forget everything when you shut down, so copy files you want to keep to another drive.</p>
+  <p class="note">Hodor has not been tried on a real PC yet, only in virtual machines.</p>
 </section>
 
 <section id="pi">
@@ -253,7 +266,7 @@ hodor rollback 12</pre>
 <section id="help">
   <h2>When something is wrong</h2>
   <details><summary>The start menu comes back after installing</summary><p>The virtual machine still starts from the Hodor file. Shut it down, remove the file from its CD/DVD drive in the settings, and start it again.</p></details>
-  <details><summary>It is slow</summary><p>Check that the machine has 4 GB of memory and 2 or more processors. Take the right file as well: a Mac with an Apple chip needs the first one, and other computers need the second. Settings also has a smaller screen size, which helps in a virtual machine.</p></details>
+  <details><summary>It is slow</summary><p>Check that the machine has 4 GB of memory and 2 or more processors. Take the right file as well: a Mac with an Apple chip needs the one for Apple chips, and other computers need Intel or AMD. Settings also has a smaller screen size, which helps in a virtual machine.</p></details>
   <details><summary>The screen is black or looks broken</summary><p>Restart and choose <b>Try Hodor (safe graphics)</b> in the start menu.</p></details>
   <details><summary>There is no internet</summary><p>Click the shield at the top right. If it says Offline, choose Normal. In Private, the first connection can take a minute.</p></details>
   <details><summary>Copy and paste does not work</summary><p>It works in UTM and other apps that use QEMU. Make sure that sharing the clipboard is on in the settings of the machine. VirtualBox is not supported yet.</p></details>

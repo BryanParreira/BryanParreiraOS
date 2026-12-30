@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://bryanparreira.com/hodor/img/desktop.jpg">
 <link rel="icon" href="img/icon.png">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="home.css?v=ce6d6ac7">
+<link rel="stylesheet" href="home.css?v=8e54ee49">
 </head>
 <body>
 <header id="top">
@@ -199,33 +199,26 @@
 </section>
 
 <section id="download">
-  <div class="top"><h2>Choose your computer</h2><p>Each kind gets its own file. All of them are free, and <code>hodor update</code> keeps every one up to date.</p></div>
+  <div class="top"><h2>How do you want to run it?</h2><p>Pick the way that suits you. Every version is free, and <code>hodor update</code> keeps it up to date.</p></div>
   <div class="files">
-    <article data-kind="arm64">
-      <svg viewBox="0 0 320 190" aria-hidden="true"><path d="M58 18h204a10 10 0 0 1 10 10v124H48V28a10 10 0 0 1 10-10Z" fill="#c9ced6"/><path d="M56 26h208v120H56z" fill="#0a0b0d"/><path d="M264 26v120H150z" fill="#17191e"/><path d="M22 152h276l10 12a6 6 0 0 1-5 9H17a6 6 0 0 1-5-9Z" fill="#e6e9ed"/><path d="M17 173h286l5-5H12Z" fill="#8f97a3"/><path d="M132 152h56c0 5-4 8-8 8h-40c-4 0-8-3-8-8Z" fill="#a9b0bb"/><image href="img/icon.png" x="122" y="46" width="76" height="76"/></svg>
-      <h3>Mac with an Apple chip</h3>
-      <p>M1 or newer. Runs in any virtual machine app, such as UTM.</p>
-      <p class="state">Checking</p>
+    <article id="vm" class="">
+      <div class="face"><svg class="art" viewBox="0 0 320 220" aria-hidden="true"><path d="M52 14h216a12 12 0 0 1 12 12v146H40V26a12 12 0 0 1 12-12Z" fill="#3a3f49"/><path d="M50 24h220v138H50z" fill="#8fb2ea"/><path d="M50 162V96c60-34 130 22 220-14v80Z" fill="#5c86cc"/><path d="M8 172h304l-10 20a10 10 0 0 1-9 6H27a10 10 0 0 1-9-6Z" fill="#f4f6f8"/><path d="M14 184h292l-4 8a10 10 0 0 1-9 6H27a10 10 0 0 1-9-6Z" fill="#a9b0bb"/><rect x="92" y="42" width="136" height="102" rx="8" fill="#0a0b0d"/><path d="M92 58V50a8 8 0 0 1 8-8h120a8 8 0 0 1 8 8v8Z" fill="#2c3037"/><circle cx="103" cy="50" r="3.5" fill="#ff5f57"/><circle cx="114" cy="50" r="3.5" fill="#febc2e"/><circle cx="125" cy="50" r="3.5" fill="#28c840"/><image href="img/icon.png" x="123" y="63" width="74" height="74"/></svg><div><h3>Virtual Machines</h3><ul><li>Your own system stays as it is</li><li>Works on Mac, Windows and Linux</li><li>Copy and paste both ways in UTM</li><li class="not">Shares the memory of your computer</li></ul></div></div>
+      <div class="body"><strong>Best for most people</strong><p>Hodor in a window, inside UTM, VMware, Parallels, VirtualBox or <a href="https://github.com/BryanParreira/Orbit/releases">Orbit</a>. The easiest way to start.</p><div class="slot" data-file="arm64"><b>Apple chip, M1 or newer</b><span class="state">Checking</span></div><div class="slot" data-file="amd64"><b>Intel or AMD</b><span class="state">Checking</span></div><a class="how-to" href="guide.html#vm">How to install in a virtual machine</a></div>
     </article>
-    <article data-kind="amd64">
-      <svg viewBox="0 0 320 190" aria-hidden="true"><path d="M26 16h196a8 8 0 0 1 8 8v116H18V24a8 8 0 0 1 8-8Z" fill="#23262c"/><path d="M26 24h196v108H26z" fill="#0a0b0d"/><path d="M222 24v108H118z" fill="#17191e"/><path d="M106 140h36l5 28h-46Z" fill="#8f97a3"/><path d="M78 168h92v7H78z" fill="#c9ced6"/><path d="M246 30h56v145h-56z" fill="#2c3037"/><path d="M288 30h14v145h-14z" fill="#1b1e23"/><circle cx="267" cy="80" r="17" fill="#d63a30"/><circle cx="267" cy="80" r="10" fill="#0a0b0d"/><circle cx="267" cy="124" r="17" fill="#d63a30"/><circle cx="267" cy="124" r="10" fill="#0a0b0d"/><path d="M254 40h26v8h-26z" fill="#8f97a3"/><image href="img/icon.png" x="88" y="42" width="72" height="72"/></svg>
-      <h3>Windows PC or Intel computer</h3>
-      <p>Intel or AMD. Runs in a virtual machine, or on the computer itself from a USB stick.</p>
-      <p class="state">Checking</p>
+    <article id="pc" class="">
+      <div class="face"><svg class="art" viewBox="0 0 320 220" aria-hidden="true"><path d="M20 26h196a10 10 0 0 1 10 10v122H10V36a10 10 0 0 1 10-10Z" fill="#23262c"/><path d="M20 36h196v110H20z" fill="#0a0b0d"/><path d="M216 36v110H112z" fill="#17191e"/><path d="M98 158h40l6 32H92Z" fill="#8f97a3"/><path d="M68 188h100v9H68z" fill="#5d6470"/><path d="M242 36h62a6 6 0 0 1 6 6v155h-74V42a6 6 0 0 1 6-6Z" fill="#2c3037"/><path d="M292 36h12a6 6 0 0 1 6 6v155h-18Z" fill="#17191e"/><path d="M248 50h32v9h-32z" fill="#8f97a3"/><circle cx="264" cy="98" r="20" fill="#d9342a"/><circle cx="264" cy="98" r="12" fill="#0a0b0d"/><circle cx="264" cy="150" r="20" fill="#d9342a"/><circle cx="264" cy="150" r="12" fill="#0a0b0d"/><image href="img/icon.png" x="74" y="48" width="88" height="88"/></svg><div><h3>Installer Images</h3><ul><li>All the speed of your hardware</li><li>Whole disk encryption</li><li>Your computer starts into Hodor</li><li class="not">Can erase the disk you choose</li><li class="not">Not for Macs with an Apple chip</li></ul></div></div>
+      <div class="body"><p>Hodor as the operating system of a real computer. Write the file to a USB stick and start from it. It has only been tested in virtual machines so far, so do not begin with a computer you depend on.</p><div class="slot" data-file="amd64"><b>Intel or AMD</b><span class="state">Checking</span></div><a class="how-to" href="guide.html#pc">How to install on a computer</a></div>
     </article>
-    <article data-kind="raspi">
-      <svg viewBox="0 0 320 190" aria-hidden="true"><rect x="38" y="22" width="232" height="146" rx="12" fill="#1f7a45"/><path d="M258 22a12 12 0 0 1 12 12v122a12 12 0 0 1-12 12H110Z" fill="#196639"/><g fill="#d9dde3"><rect x="238" y="34" width="46" height="34"/><rect x="238" y="76" width="46" height="34"/><rect x="232" y="120" width="52" height="38"/></g><g fill="#a5adb8"><rect x="276" y="34" width="8" height="34"/><rect x="276" y="76" width="8" height="34"/><rect x="276" y="120" width="8" height="38"/></g><rect x="112" y="66" width="60" height="60" rx="4" fill="#c9ced6"/><path d="M172 70v52a4 4 0 0 1-4 4h-52Z" fill="#a5adb8"/><rect x="66" y="78" width="32" height="36" fill="#14161a"/><rect x="60" y="30" width="150" height="14" fill="#14161a"/><g fill="#e2c15a"><path d="M64 33h4v3h-4zM64 39h4v3h-4z"/><path d="M71 33h4v3h-4zM71 39h4v3h-4z"/><path d="M79 33h4v3h-4zM79 39h4v3h-4z"/><path d="M86 33h4v3h-4zM86 39h4v3h-4z"/><path d="M93 33h4v3h-4zM93 39h4v3h-4z"/><path d="M100 33h4v3h-4zM100 39h4v3h-4z"/><path d="M108 33h4v3h-4zM108 39h4v3h-4z"/><path d="M115 33h4v3h-4zM115 39h4v3h-4z"/><path d="M122 33h4v3h-4zM122 39h4v3h-4z"/><path d="M130 33h4v3h-4zM130 39h4v3h-4z"/><path d="M137 33h4v3h-4zM137 39h4v3h-4z"/><path d="M144 33h4v3h-4zM144 39h4v3h-4z"/><path d="M152 33h4v3h-4zM152 39h4v3h-4z"/><path d="M159 33h4v3h-4zM159 39h4v3h-4z"/><path d="M166 33h4v3h-4zM166 39h4v3h-4z"/><path d="M174 33h4v3h-4zM174 39h4v3h-4z"/><path d="M181 33h4v3h-4zM181 39h4v3h-4z"/><path d="M188 33h4v3h-4zM188 39h4v3h-4z"/><path d="M195 33h4v3h-4zM195 39h4v3h-4z"/><path d="M203 33h4v3h-4zM203 39h4v3h-4z"/></g><rect x="58" y="154" width="26" height="18" fill="#d9dde3"/><rect x="104" y="150" width="36" height="22" fill="#d9dde3"/><circle cx="50" cy="34" r="5" fill="#0f4526"/><circle cx="50" cy="156" r="5" fill="#0f4526"/><circle cx="222" cy="156" r="5" fill="#0f4526"/><image href="img/icon.png" x="121" y="75" width="42" height="42"/></svg>
-      <h3>Raspberry Pi</h3>
-      <p>A Pi 4 or 3, started from a memory card. It is new and has not been tried on a real board yet.</p>
-      <p class="state">Checking</p>
+    <article id="live" class="">
+      <div class="face"><svg class="art" viewBox="0 0 320 220" aria-hidden="true"><g transform="rotate(-28 160 110)"><path d="M224 72h64a6 6 0 0 1 6 6v64a6 6 0 0 1-6 6h-64Z" fill="#dfe3e9"/><path d="M224 124h70v18a6 6 0 0 1-6 6h-64Z" fill="#a5adb8"/><path d="M250 88h20v14h-20zM250 118h20v14h-20z" fill="#3a3f49"/><rect x="28" y="54" width="198" height="112" rx="22" fill="#d9342a"/><path d="M28 124h198v20a22 22 0 0 1-22 22H50a22 22 0 0 1-22-22Z" fill="#a31b14"/><circle cx="52" cy="110" r="9" fill="#5d0f0b"/></g><image href="img/icon.png" x="84" y="74" width="104" height="104"/></svg><div><h3>Live USB</h3><ul><li>Nothing to install</li><li>Your disk is left alone</li><li>Ghost mode sends everything through Tor</li><li class="not">Forgets everything when you shut down</li><li class="not">Slower than an installed system</li></ul></div></div>
+      <div class="body"><p>Carry Hodor on a USB stick and start it on a computer when you need it. It is the same file as the installer: choose Try or Ghost mode in the start menu.</p><div class="slot" data-file="amd64"><b>Intel or AMD</b><span class="state">Checking</span></div><a class="how-to" href="guide.html#live">How to start from a USB stick</a></div>
+    </article>
+    <article id="pi" class="">
+      <div class="face"><svg class="art" viewBox="0 0 320 190" aria-hidden="true"><rect x="38" y="22" width="232" height="146" rx="12" fill="#1f7a45"/><path d="M258 22a12 12 0 0 1 12 12v122a12 12 0 0 1-12 12H110Z" fill="#196639"/><g fill="#d9dde3"><rect x="238" y="34" width="46" height="34"/><rect x="238" y="76" width="46" height="34"/><rect x="232" y="120" width="52" height="38"/></g><g fill="#a5adb8"><rect x="276" y="34" width="8" height="34"/><rect x="276" y="76" width="8" height="34"/><rect x="276" y="120" width="8" height="38"/></g><rect x="112" y="66" width="60" height="60" rx="4" fill="#c9ced6"/><path d="M172 70v52a4 4 0 0 1-4 4h-52Z" fill="#a5adb8"/><rect x="66" y="78" width="32" height="36" fill="#14161a"/><rect x="60" y="30" width="150" height="14" fill="#14161a"/><g fill="#e2c15a"><path d="M64 33h4v3h-4zM64 39h4v3h-4z"/><path d="M71 33h4v3h-4zM71 39h4v3h-4z"/><path d="M79 33h4v3h-4zM79 39h4v3h-4z"/><path d="M86 33h4v3h-4zM86 39h4v3h-4z"/><path d="M93 33h4v3h-4zM93 39h4v3h-4z"/><path d="M100 33h4v3h-4zM100 39h4v3h-4z"/><path d="M108 33h4v3h-4zM108 39h4v3h-4z"/><path d="M115 33h4v3h-4zM115 39h4v3h-4z"/><path d="M122 33h4v3h-4zM122 39h4v3h-4z"/><path d="M130 33h4v3h-4zM130 39h4v3h-4z"/><path d="M137 33h4v3h-4zM137 39h4v3h-4z"/><path d="M144 33h4v3h-4zM144 39h4v3h-4z"/><path d="M152 33h4v3h-4zM152 39h4v3h-4z"/><path d="M159 33h4v3h-4zM159 39h4v3h-4z"/><path d="M166 33h4v3h-4zM166 39h4v3h-4z"/><path d="M174 33h4v3h-4zM174 39h4v3h-4z"/><path d="M181 33h4v3h-4zM181 39h4v3h-4z"/><path d="M188 33h4v3h-4zM188 39h4v3h-4z"/><path d="M195 33h4v3h-4zM195 39h4v3h-4z"/><path d="M203 33h4v3h-4zM203 39h4v3h-4z"/></g><rect x="58" y="154" width="26" height="18" fill="#d9dde3"/><rect x="104" y="150" width="36" height="22" fill="#d9dde3"/><circle cx="50" cy="34" r="5" fill="#0f4526"/><circle cx="50" cy="156" r="5" fill="#0f4526"/><circle cx="222" cy="156" r="5" fill="#0f4526"/><image href="img/icon.png" x="121" y="75" width="42" height="42"/></svg><div><h3>ARM Boards</h3><ul><li>Raspberry Pi 4 and Raspberry Pi 3</li><li>Starts from a memory card</li><li>Same apps and same updates</li><li class="not">Not for the Raspberry Pi 5 yet</li><li class="not">No disk encryption</li></ul></div></div>
+      <div class="body"><p>A small, quiet Hodor computer. A Pi 4 with 4 GB of memory is best. This version is new and has not been tried on a real board yet.</p><div class="slot" data-file="raspi"><b>Raspberry Pi 4 and 3</b><span class="state">Checking</span></div><a class="how-to" href="guide.html#pi">How to install on a Raspberry Pi</a></div>
     </article>
   </div>
   <details id="check" hidden><summary>Check that a file arrived complete</summary><p>Compare its SHA-256 with this:</p></details>
-  <ol class="how">
-    <li><h3>Download it</h3><p>One file. Keep 25 GB or more free on your computer.</p></li>
-    <li><h3>Start from it</h3><p>Pick the file in <a href="https://mac.getutm.app">UTM</a>, VMware, Parallels, VirtualBox or <a href="https://github.com/BryanParreira/Orbit/releases">Orbit</a>. Or write it to a USB stick or memory card.</p></li>
-    <li><h3>Answer three short pages</h3><p>Keyboard and internet, your name and password, and your computer.</p></li>
-  </ol>
   <p class="help"><a class="more" href="guide.html">Open the step by step guide</a></p>
 </section>
 </main>
@@ -235,6 +228,6 @@
   <p>Made by <a href="/">Bryan Parreira</a>. Built on <a href="https://www.debian.org">Debian</a>, whose source code is at <a href="https://sources.debian.org">sources.debian.org</a>. Hodor is not part of Debian. Only test computers that are yours, or that you may test.</p>
   <p>App and tool names and logos belong to their makers. Many tool icons are drawn by <a href="https://gitlab.com/kalilinux/packages/kali-menu">Kali Linux</a> and used under GPL 3.</p>
 </footer>
-<script src="downloads.js?v=370e5720"></script>
+<script src="downloads.js?v=eaf0493b"></script>
 </body>
 </html>

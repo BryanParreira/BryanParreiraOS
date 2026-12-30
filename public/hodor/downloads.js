@@ -6,15 +6,18 @@ const make = (tag, text, name) => Object.assign(document.createElement(tag), { t
 const every = (what, inside = document) => [...inside.querySelectorAll(what)];
 
 function show(list) {
-  const check = document.getElementById("check"), versions = [];
-  for (const card of every("article[data-kind]")) {
-    const got = list[card.dataset.kind], state = card.querySelector(".state");
+  const check = document.getElementById("check"), versions = [], listed = new Set();
+  for (const slot of every("[data-file]")) {
+    const kind = slot.dataset.file, got = list[kind], state = slot.querySelector(".state");
     if (!got) { state.textContent = "Coming soon"; continue; }
     const go = make("a", `Download, ${(got.size / 1e9).toFixed(1)} GB`, "go");
     go.href = FILES + encodeURIComponent(got.file);
-    state.replaceChildren(go);
+    go.setAttribute("aria-label", `${go.textContent}, ${slot.querySelector("b").textContent}`);
+    state.replaceWith(go);
+    if (listed.has(kind)) continue;
+    listed.add(kind);
     versions.push(got.version);
-    const line = make("p", card.querySelector("h3").textContent + ": ");
+    const line = make("p", got.file + ": ");
     line.append(make("code", got.sha256));
     check.append(line);
     check.hidden = false;
