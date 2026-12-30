@@ -34,11 +34,9 @@ section { padding: clamp(72px, 10vw, 136px) var(--edge) 0; }
 article { display: grid; grid-template-rows: auto 1fr auto; gap: 6px; background: var(--panel); border-radius: 18px; padding: 28px; }
 article p { color: var(--dim); }
 .state { margin-top: 18px; min-height: 48px; display: flex; align-items: center; font-weight: 600; }
-.command { margin-top: 16px; background: var(--panel); border-radius: 18px; padding: 28px; }
-.command p { color: var(--dim); margin-top: 6px; max-width: 68ch; }
-.command[hidden] { display: none; }
-pre { margin: 18px 0; padding: 18px; background: #050608; border-radius: 12px; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
-.command .after { margin-top: 18px; }
+#check { font-size: 14px; }
+#check code { font-size: 13px; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
 
 figure img { border-radius: 16px; }
 .pair { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 80px); align-items: center; margin-top: clamp(72px, 9vw, 128px); }
