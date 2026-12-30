@@ -463,7 +463,7 @@ export const APPS: AppProject[] = [
         os: true,
         platforms: ['mac'],
         requirements:
-            '4 GB of memory and 20 GB of disk space. The first version is for Macs with Apple silicon, in a virtual machine. Intel, AMD and Raspberry Pi versions come later.',
+            '4 GB of memory and 20 GB of disk space. There is a version for Macs with Apple silicon, one for Intel and AMD computers, and one for the Raspberry Pi 3 and 4.',
         price: 'Free',
         intro: 'A complete operating system that I build myself, for learning and doing security and for everyday use. It is based on Debian Linux, with its own desktop, installer, updates and look.',
         overview: [
