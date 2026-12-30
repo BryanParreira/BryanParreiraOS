@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hodor: a security system that feels good to use</title>
+<meta name="description" content="Hodor is a free Linux system for security work and everyday use. Fast, private and easy to install.">
+<meta name="theme-color" content="#08090b">
+<meta property="og:title" content="Hodor">
+<meta property="og:description" content="A free Linux system for security work and everyday use.">
+<meta property="og:image" content="img/desktop.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <a class="mark" href="#top"><img src="img/icon.png" alt="" width="34" height="34">Hodor</a>
+    <span><a href="#inside">What's inside</a><a href="#install">How to install</a><a class="get" href="#download">Download</a></span>
+  </nav>
+  <div class="lead" id="top">
+    <h1>Hodor</h1>
+    <p>A free Linux system for learning and doing security, made to be nice to use all day.</p>
+    <a class="go" href="#download">Get Hodor</a>
+    <small id="now">Version 0.1, an early release</small>
+  </div>
+</header>
+
+<main>
+<section id="download">
+  <h2>Choose your computer</h2>
+  <p class="under">Each one gets its own file. New versions show up here by themselves.</p>
+  <div class="files">
+    <article data-kind="arm64">
+      <h3>Mac with an Apple chip</h3>
+      <p>Runs in a window on your Mac with Orbit. M1 or newer.</p>
+      <p class="state">Checking</p>
+    </article>
+    <article data-kind="amd64">
+      <h3>Windows PC or Intel computer</h3>
+      <p>For regular computers with an Intel or AMD processor.</p>
+      <p class="state">Checking</p>
+    </article>
+    <article data-kind="raspi">
+      <h3>Raspberry Pi</h3>
+      <p>A lighter Hodor for small boards.</p>
+      <p class="state">Checking</p>
+    </article>
+    <article>
+      <h3>Orbit for Mac</h3>
+      <p>The app that runs Hodor on a Mac. It needs macOS 26 or newer.</p>
+      <p class="state"><a class="go" href="https://github.com/BryanParreira/Orbit/releases/tag/v0.1.15">Get Orbit 0.1.15</a></p>
+    </article>
+  </div>
+  <div class="command" id="command" hidden>
+    <h3>Download Hodor for Mac</h3>
+    <p>Open Terminal on your Mac, paste this line and press Return. It downloads Hodor into your Downloads folder and checks that the file is complete.</p>
+    <pre><code></code></pre>
+    <button type="button" class="go">Copy the line</button>
+    <p class="after">When it says <b>OK</b>, the file is ready. <a class="parts" href="https://github.com/BryanParreira/hodor-downloads/releases">See all files</a></p>
+  </div>
+</section>
+
+<section id="inside">
+  <figure class="wide"><img src="img/desktop.jpg" alt="Hodor's desktop with the steel wolf and the dock" width="1800" height="1130" loading="lazy"></figure>
+  <div class="pair">
+    <div><h2>Practise on real targets</h2><p>The Practice Lab starts three broken servers inside your own computer, closed off from the internet. There are 13 challenges, with hints when you get stuck and an explanation once you solve one.</p></div>
+    <figure><img src="img/lab.jpg" alt="The Practice Lab next to an Nmap scan" width="1800" height="970" loading="lazy"></figure>
+  </div>
+  <div class="pair flip">
+    <div><h2>Your tools, one click away</h2><p>Nmap and Wireshark are ready to use. Burp Suite, ZAP, Metasploit and Ghidra come straight from the people who make them when you ask for them.</p></div>
+    <figure><img src="img/tools.jpg" alt="The Security page with its tools" width="1800" height="1131" loading="lazy"></figure>
+  </div>
+  <div class="pair">
+    <div><h2>Go private from the top bar</h2><p>One switch sends every app through Tor, or takes the whole computer offline. A red light shows when something uses your microphone, camera or screen.</p></div>
+    <figure><img src="img/private.jpg" alt="The privacy switch: Normal, Private and Offline" width="720" height="450" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="install">
+  <h2>Install it on a Mac</h2>
+  <ol>
+    <li><h3>Get Orbit</h3><p>Drag it to Applications. This version is not checked by Apple yet, so the first time go to System Settings, Privacy &amp; Security, and choose Open Anyway. Let Orbit install QEMU when it asks.</p></li>
+    <li><h3>Download Hodor</h3><p>Use the line above. You need about 6 GB of free space for the download, and 20 GB or more for Hodor itself.</p></li>
+    <li><h3>Make a new machine</h3><p>In Orbit, choose New Machine, then Hodor, and pick the file you downloaded. Give it 4 GB of memory or more.</p></li>
+    <li><h3>Follow three short pages</h3><p>Keyboard and Wi-Fi, your name and password, and the disk. Then restart, and you are in.</p></li>
+  </ol>
+  <p class="keep">After that, Hodor updates itself from the inside. Run <code>hodor update</code> in the terminal.</p>
+</section>
+</main>
+
+<footer>
+  <p>Made by <a href="/">Bryan Parreira</a>. Built on <a href="https://www.debian.org">Debian</a>, whose source code is at <a href="https://sources.debian.org">sources.debian.org</a>. Hodor is not part of Debian. Only test computers that are yours, or that you may test.</p>
+</footer>
+<script src="downloads.js"></script>
+</body>
+</html>
