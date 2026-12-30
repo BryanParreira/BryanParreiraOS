@@ -1,12 +1,12 @@
 // The newest Hodor for each kind of computer comes from a small list next to the files, so this page
-// needs no edit when a new version comes out:
+// needs no edit when a new version comes out. People always get the newest one, so it shows no number:
 // { "arm64": { "version": "0.1.0-122", "file": "hodor-arm64-0.1.0-122.iso", "size": 2736660480, "sha256": "..." } }
 const FILES = "https://get.bryanparreira.com/hodor/";
 const make = (tag, text, name) => Object.assign(document.createElement(tag), { textContent: text ?? "", className: name ?? "" });
 const every = (what, inside = document) => [...inside.querySelectorAll(what)];
 
 function show(list) {
-  const check = document.getElementById("check"), versions = [], listed = new Set();
+  const check = document.getElementById("check"), listed = new Set();
   for (const slot of every("[data-file]")) {
     const kind = slot.dataset.file, got = list[kind], state = slot.querySelector(".state");
     if (!got) { state.textContent = "Coming soon"; continue; }
@@ -16,13 +16,11 @@ function show(list) {
     state.replaceWith(go);
     if (listed.has(kind)) continue;
     listed.add(kind);
-    versions.push(got.version);
-    const line = make("p", got.file + ": ");
+    const line = make("p", slot.querySelector("b").textContent + ": ");
     line.append(make("code", got.sha256));
     check.append(line);
     check.hidden = false;
   }
-  if (versions.length) document.getElementById("now").textContent = `Version ${versions[0]}, an early release`;
 }
 fetch(FILES + "index.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).then(show).catch(() => show({}));
 
