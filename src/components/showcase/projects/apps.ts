@@ -3,6 +3,7 @@ import notizIcon from '../../../assets/pictures/projects/icons/notiz.png';
 import runeIcon from '../../../assets/pictures/projects/icons/rune.png';
 import orbitIcon from '../../../assets/pictures/projects/icons/orbit.png';
 import bastionIcon from '../../../assets/pictures/projects/icons/bastion.png';
+import hodorIcon from '../../../assets/pictures/projects/icons/hodor.png';
 import parla1 from '../../../assets/pictures/projects/software/parla1.png';
 import parla2 from '../../../assets/pictures/projects/software/parla2.png';
 import rune1 from '../../../assets/pictures/projects/software/rune1.png';
@@ -16,6 +17,9 @@ import bastion1 from '../../../assets/pictures/projects/software/bastion-monitor
 import bastion2 from '../../../assets/pictures/projects/software/bastion-rules-light.png';
 import bastion3 from '../../../assets/pictures/projects/software/bastion-connections-light.png';
 import bastion4 from '../../../assets/pictures/projects/software/bastion-monitor-dark.png';
+import hodor1 from '../../../assets/pictures/projects/software/hodor1.jpg';
+import hodor2 from '../../../assets/pictures/projects/software/hodor2.jpg';
+import hodor3 from '../../../assets/pictures/projects/software/hodor3.jpg';
 
 export type Platform = 'mac' | 'windows' | 'linux';
 
@@ -34,6 +38,8 @@ export interface AppProject {
     // GitHub owner/name; downloads come from its latest release. Left out
     // for apps with no public release yet.
     repo?: string;
+    // Has its own page on this site with the downloads, instead of `repo`
+    page?: string;
     platforms: Platform[];
     // Platforms whose builds are still in preview
     previewPlatforms?: Platform[];
@@ -444,6 +450,85 @@ export const APPS: AppProject[] = [
         notes: [
             'Bastion is a pre-release. It monitors outgoing connections only; incoming-connection monitoring is not built yet.',
             'If you use Little Snitch, remove it first. Two content filters at once can conflict.',
+        ],
+    },
+    {
+        slug: 'Hodor',
+        name: 'Hodor',
+        tagline: 'A Security System That Feels Good to Use',
+        icon: hodorIcon,
+        page: '/hodor/',
+        platforms: ['mac'],
+        requirements:
+            'A Mac with Apple silicon, macOS 26+ and Orbit. 4 GB of memory for the machine and 20 GB of disk space. Intel, AMD and Raspberry Pi versions come later.',
+        price: 'Free',
+        intro: 'My own Linux system, for learning and doing security and for everyday use. Based on Debian 13, with its own desktop, installer, updates and look.',
+        overview: [
+            'Security systems are often powerful and unpleasant to live in. Hodor puts the tools, a private mode and a place to practise into a fast, quiet desktop where everything works with the mouse.',
+            'Setup is three short pages: keyboard and Wi-Fi, your account, and the disk, with encryption as one switch. After that Hodor updates itself from its own signed channel, and restore points let you go back if something breaks.',
+        ],
+        features: [
+            {
+                title: 'Practice Lab',
+                body: 'Three broken servers inside your own computer, closed off from the internet, with 13 challenges, hints and an explanation for each one.',
+            },
+            {
+                title: 'Security Tools',
+                body: 'Nmap and Wireshark are ready to use. Burp Suite, ZAP, Metasploit and Ghidra are fetched from their makers when you ask for them.',
+            },
+            {
+                title: 'One Privacy Switch',
+                body: 'Normal, Private or Offline from the top bar. Private sends every app through Tor and blocks what cannot go that way.',
+            },
+            {
+                title: 'Open Safely',
+                body: 'Open a file you do not trust in a sealed window with no internet and no access to your files. Closing it erases everything.',
+            },
+            {
+                title: 'Who Is Watching',
+                body: 'A red light in the top bar when something uses the microphone, the camera or the screen, with its name and a Stop button.',
+            },
+            {
+                title: 'Ghost Mode',
+                body: 'Start from the install disc without installing. Nothing is saved to the computer, and every connection goes through Tor.',
+            },
+        ],
+        architecture: [
+            'Hodor is built with Debian live-build. The desktop is labwc, a light Wayland window manager, with its own dock, settings, login page and installer written in Python and GTK 4.',
+            'Hodor is delivered as Debian packages from a signed repository, so an installed computer gets new versions with one command. The system disk is Btrfs with a restore point before each update.',
+        ],
+        stack: [
+            { label: 'Base', value: 'Debian 13, live-build' },
+            { label: 'Desktop', value: 'labwc, Wayland, GTK 4, Python' },
+            { label: 'Privacy', value: 'Tor, nftables, bubblewrap' },
+            { label: 'Storage', value: 'Btrfs, snapper, LUKS' },
+            { label: 'Updates', value: 'Signed APT repository' },
+        ],
+        screenshots: [
+            {
+                src: hodor1,
+                alt: "Hodor's desktop",
+                caption: 'The desktop with the dock and the top bar.',
+            },
+            {
+                src: hodor2,
+                alt: 'The Practice Lab in Hodor',
+                caption: 'The Practice Lab next to an Nmap scan of its servers.',
+            },
+            {
+                src: hodor3,
+                alt: 'The Security page in Hodor',
+                caption: 'Security tools, grouped by what they are for.',
+            },
+        ],
+        installSteps: [
+            'Install Orbit on your Mac.',
+            'Open the Hodor page and copy the download line into Terminal.',
+            'In Orbit, choose New Machine, then Hodor, and pick the file.',
+            'Follow the three setup pages and restart.',
+        ],
+        notes: [
+            'Hodor is an early release. Only test computers that are yours, or that you may test.',
         ],
     },
 ];

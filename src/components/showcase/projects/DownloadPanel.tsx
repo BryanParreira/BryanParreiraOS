@@ -23,6 +23,20 @@ const DownloadPanel: React.FC<DownloadPanelProps> = ({ app }) => {
         !!app.previewPlatforms?.includes(asset.platform);
 
     const renderAssets = () => {
+        if (app.page) {
+            return (
+                <div style={styles.column}>
+                    <a
+                        className="site-button download-button"
+                        href={app.page}
+                        target="_blank"
+                        rel="noreferrer"
+                    >
+                        Open the {app.name} page
+                    </a>
+                </div>
+            );
+        }
         if (!hasRelease) {
             return (
                 <p style={styles.notice}>
@@ -117,7 +131,7 @@ const DownloadPanel: React.FC<DownloadPanelProps> = ({ app }) => {
             <div style={styles.header}>
                 <img src={app.icon} alt="" style={styles.icon} />
                 <div style={styles.headerText}>
-                    <h3>{hasRelease ? `Download ${app.name}` : app.name}</h3>
+                    <h3>{hasRelease || app.page ? `Download ${app.name}` : app.name}</h3>
                     <p style={styles.muted}>
                         {release.status === 'ready'
                             ? `Version ${release.release.version} · ${formatDate(
@@ -135,6 +149,7 @@ const DownloadPanel: React.FC<DownloadPanelProps> = ({ app }) => {
             )}
             {visitorPlatform !== 'mobile' &&
                 visitorPlatform !== null &&
+                !app.page &&
                 !supportsVisitor && (
                     <p style={styles.notice}>
                         {app.name} isn't available for{' '}

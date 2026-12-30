@@ -22,8 +22,8 @@ const AppCard: React.FC<{ app: AppProject }> = ({ app }) => {
     // Straight to the installer for the visitor's system when there is one
     let downloadUrl = app.repo
         ? `https://github.com/${app.repo}/releases/latest`
-        : undefined;
-    let downloadLabel = 'Download';
+        : app.page;
+    let downloadLabel = app.page ? `Get ${app.name}` : 'Download';
     if (release.status === 'ready') {
         const asset = release.release.assets.find(
             (a) => a.platform === visitorPlatform
@@ -68,6 +68,7 @@ const AppCard: React.FC<{ app: AppProject }> = ({ app }) => {
                     <a
                         className="site-button download-button"
                         href={downloadUrl}
+                        target={app.page ? '_blank' : undefined}
                         rel="noreferrer"
                         onClick={(e) => e.stopPropagation()}
                     >
