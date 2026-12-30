@@ -30,7 +30,7 @@ small { display: block; margin-top: 16px; font-size: 14px; color: var(--dim); }
 
 section { padding: clamp(72px, 10vw, 136px) var(--edge) 0; }
 .under { margin-top: 14px; color: var(--dim); }
-.files { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 40px; }
+.files { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
 article { display: grid; grid-template-rows: auto 1fr auto; gap: 6px; background: var(--panel); border-radius: 18px; padding: 28px; }
 article p { color: var(--dim); }
 .state { margin-top: 18px; min-height: 48px; display: flex; align-items: center; font-weight: 600; }

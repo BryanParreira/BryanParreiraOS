@@ -33,23 +33,18 @@
   <div class="files">
     <article data-kind="arm64">
       <h3>Mac with an Apple chip</h3>
-      <p>Runs in a window on your Mac with Orbit. M1 or newer.</p>
+      <p>For any virtual machine app on an M1 or newer.</p>
       <p class="state">Checking</p>
     </article>
     <article data-kind="amd64">
       <h3>Windows PC or Intel computer</h3>
-      <p>For regular computers with an Intel or AMD processor.</p>
+      <p>For any virtual machine app, or straight on the computer from a USB stick.</p>
       <p class="state">Checking</p>
     </article>
     <article data-kind="raspi">
       <h3>Raspberry Pi</h3>
       <p>A lighter Hodor for small boards.</p>
       <p class="state">Checking</p>
-    </article>
-    <article>
-      <h3>Orbit for Mac</h3>
-      <p>The app that runs Hodor on a Mac. It needs macOS 26 or newer.</p>
-      <p class="state"><a class="go" href="https://github.com/BryanParreira/Orbit/releases/tag/v0.1.15">Get Orbit 0.1.15</a></p>
     </article>
   </div>
   <p class="under" id="check" hidden>To check the file yourself, its SHA-256 is <code></code></p>
@@ -72,11 +67,12 @@
 </section>
 
 <section id="install">
-  <h2>Install it on a Mac</h2>
+  <h2>Install it in a virtual machine</h2>
+  <p class="under">Hodor runs in a window next to your other apps. A Mac with an Apple chip always needs this, because it cannot start Linux from a USB stick.</p>
   <ol>
-    <li><h3>Get Orbit</h3><p>Drag it to Applications. This version is not checked by Apple yet, so the first time go to System Settings, Privacy &amp; Security, and choose Open Anyway. Let Orbit install QEMU when it asks.</p></li>
     <li><h3>Download Hodor</h3><p>Click Download above. You get one file. Leave 20 GB or more free for Hodor itself.</p></li>
-    <li><h3>Make a new machine</h3><p>In Orbit, choose New Machine, then Hodor, and pick the file you downloaded. Give it 4 GB of memory or more.</p></li>
+    <li><h3>Open your virtual machine app</h3><p>Use the one you like: <a href="https://mac.getutm.app">UTM</a>, VMware Fusion, Parallels, VirtualBox or <a href="https://github.com/BryanParreira/Orbit/releases">Orbit</a>. UTM is free.</p></li>
+    <li><h3>Make a new machine</h3><p>Choose Linux (Debian if it asks), and pick the file you downloaded. Give it 4 GB of memory or more.</p></li>
     <li><h3>Follow three short pages</h3><p>Keyboard and Wi-Fi, your name and password, and the disk. Then restart, and you are in.</p></li>
   </ol>
   <p class="keep">After that, Hodor updates itself from the inside. Run <code>hodor update</code> in the terminal.</p>
