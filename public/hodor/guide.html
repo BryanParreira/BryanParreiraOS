@@ -124,7 +124,14 @@
 
 <section id="pi">
   <h2>Install on a Raspberry Pi</h2>
-  <p>This is for a Raspberry Pi 4 or 3. It does not start on a Raspberry Pi 5 yet. A Pi 4 with 4 GB of memory or more is best. A Pi 3 has only 1 GB, so open one app at a time there.</p>
+  <p>One file works for all of these boards. 4 GB of memory or more is best.</p>
+  <table>
+    <tr><th>Raspberry Pi 5</th><td>Works with 2 GB or more. Hodor does not control the fan of the official cooler yet, so use a case that keeps the Pi cool by itself.</td></tr>
+    <tr><th>Raspberry Pi 4 and 400</th><td>Works with 2 GB or more. The Compute Module 4 on its official board too.</td></tr>
+    <tr><th>Raspberry Pi 3</th><td>The 3B and 3B+ have only 1 GB, so open one app at a time.</td></tr>
+    <tr><th>Not possible</th><td>Pi 1, Pi 2 and Zero. They are too old for Hodor or have too little memory.</td></tr>
+    <tr><th>Not yet</th><td>Pi 500 and Compute Module 5. Debian does not support them yet.</td></tr>
+  </table>
   <ol class="steps">
     <li>Get a memory card of 16 GB or more. Everything on it will be erased.</li>
     <li>Install <a href="https://www.raspberrypi.com/software/">Raspberry Pi Imager</a> or <a href="https://etcher.balena.io">balenaEtcher</a> on your computer.</li>
