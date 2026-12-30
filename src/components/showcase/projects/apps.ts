@@ -523,7 +523,7 @@ export const APPS: AppProject[] = [
         ],
         installSteps: [
             'Install Orbit on your Mac.',
-            'Open the Hodor page and copy the download line into Terminal.',
+            'Open the Hodor page and click Download.',
             'In Orbit, choose New Machine, then Hodor, and pick the file.',
             'Follow the three setup pages and restart.',
         ],
