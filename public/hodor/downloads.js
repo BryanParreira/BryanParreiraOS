@@ -23,3 +23,17 @@ function show(list) {
 }
 
 fetch(FILES + "index.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).then(show).catch(() => show({}));
+
+// The tools, one subject at a time. Without this script they are simply all listed.
+const all = document.querySelector(".all"), kinds = [...document.querySelectorAll(".kinds a")];
+function pick(link) {
+  for (const k of kinds) {
+    const on = k === link;
+    k.classList.toggle("on", on);
+    k.setAttribute("aria-pressed", on);
+    document.querySelector(k.hash).classList.toggle("on", on);
+  }
+}
+all.classList.add("tabbed");
+for (const k of kinds) { k.role = "button"; k.onclick = e => { e.preventDefault(); pick(k); }; }
+pick(kinds.find(k => k.hash === location.hash) || kinds[0]);

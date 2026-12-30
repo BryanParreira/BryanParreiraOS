@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hodor guide: install, use and update</title>
+<meta name="description" content="How to install Hodor in UTM, VMware, Parallels or VirtualBox, find your way around, update it and fix problems.">
+<meta name="theme-color" content="#08090b">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="guide">
+<nav>
+  <a class="mark" href="./"><img src="img/icon.png" alt="" width="34" height="34">Hodor</a>
+  <span><a href="./#tools">Security tools</a><a class="keepit" href="./#download">Download</a></span>
+</nav>
+<div class="book">
+<aside>
+  <a href="#need">What you need</a>
+  <a href="#vm">Install in a virtual machine</a>
+  <a href="#pc">Install on a PC</a>
+  <a href="#setup">The three setup pages</a>
+  <a href="#way">Find your way</a>
+  <a href="#apps">Get and remove apps</a>
+  <a href="#update">Update, and go back</a>
+  <a href="#private">Privacy</a>
+  <a href="#lab">Practice Lab</a>
+  <a href="#keys">Keyboard shortcuts</a>
+  <a href="#commands">All commands</a>
+  <a href="#help">When something is wrong</a>
+</aside>
+<main>
+<h1>Hodor guide</h1>
+<p class="intro">Everything from the download to your hundredth day with Hodor. Read the first part to install it, and come back for the rest when you need it.</p>
+
+<section id="need">
+  <h2>What you need</h2>
+  <table>
+    <tr><th>Computer</th><td>A Mac with an Apple chip (M1 or newer), or a PC or Mac with an Intel or AMD processor</td></tr>
+    <tr><th>Memory</th><td>4 GB for Hodor. In a virtual machine, your computer should have 8 GB or more in total.</td></tr>
+    <tr><th>Disk</th><td>20 GB for Hodor, and about 3 GB for the download. 40 GB gives you room for more apps.</td></tr>
+    <tr><th>Internet</th><td>Not needed to install. You need it for updates and more apps.</td></tr>
+  </table>
+  <p>The file you download ends in <code>.iso</code>. You do not open it or unpack it. You give it to your virtual machine app.</p>
+</section>
+
+<section id="vm">
+  <h2>Install in a virtual machine</h2>
+  <p>A virtual machine is a computer in a window. Hodor stays inside it, and your own system does not change. The names of buttons can differ a little between versions of these apps.</p>
+  <details open><summary>UTM on a Mac (free)</summary>
+    <ol class="steps">
+      <li>Get UTM from <a href="https://mac.getutm.app">mac.getutm.app</a> and open it.</li>
+      <li>Click <b>Create a New Virtual Machine</b>, then <b>Virtualize</b>, then <b>Linux</b>.</li>
+      <li>Leave Apple Virtualization off. Under <b>Boot ISO Image</b>, click Browse and pick the Hodor file.</li>
+      <li>Set the memory to 4096 MB, and the disk to 40 GB.</li>
+      <li>Save it, then press the play button.</li>
+    </ol>
+    <p>Hodor is tested in UTM. Copy and paste works in both directions between your Mac and Hodor.</p>
+  </details>
+  <details><summary>VMware Fusion or Workstation</summary>
+    <ol class="steps">
+      <li>Choose <b>File</b>, then <b>New</b>, and drag the Hodor file into the window.</li>
+      <li>If it asks for the system, choose <b>Linux</b>, then the newest <b>Debian 64-bit</b> in the list.</li>
+      <li>Before you finish, open the settings and set the memory to 4096 MB and the disk to 40 GB.</li>
+      <li>Start the machine.</li>
+    </ol>
+  </details>
+  <details><summary>Parallels Desktop</summary>
+    <ol class="steps">
+      <li>Choose <b>File</b>, then <b>New</b>, then <b>Install Windows or another OS from a DVD or image file</b>.</li>
+      <li>Pick the Hodor file. If it does not know the system, choose <b>More Linux</b>, then <b>Debian</b>.</li>
+      <li>Turn on <b>Customize settings before installation</b> and give it 4 GB of memory.</li>
+      <li>Create and start the machine.</li>
+    </ol>
+  </details>
+  <details><summary>VirtualBox</summary>
+    <ol class="steps">
+      <li>Click <b>New</b>, give it a name, and pick the Hodor file as the ISO image.</li>
+      <li>Skip the unattended installation. Choose Linux, then Debian 64-bit.</li>
+      <li>Set the memory to 4096 MB, 2 processors, and a disk of 40 GB.</li>
+      <li>Start the machine.</li>
+    </ol>
+    <p>Copy and paste between VirtualBox and Hodor does not work yet. Choose the screen size yourself in Hodor's Settings.</p>
+  </details>
+  <details><summary>Orbit on a Mac</summary>
+    <ol class="steps">
+      <li>Get <a href="https://github.com/BryanParreira/Orbit/releases">Orbit</a>, my own free app for virtual machines.</li>
+      <li>Make a new machine, pick the Hodor file, and use QEMU.</li>
+      <li>Give it 4 GB of memory and start it.</li>
+    </ol>
+  </details>
+  <p class="note">UTM and Orbit are the two apps Hodor has really been tested in. It is made to work in the others as well. If something looks wrong there, choose <b>Try Hodor (safe graphics)</b> in the start menu.</p>
+</section>
+
+<section id="pc">
+  <h2>Install on a PC</h2>
+  <p>This is for computers with an Intel or AMD processor. A Mac with an Apple chip cannot do this.</p>
+  <ol class="steps">
+    <li>Save your own files somewhere else first. Installing Hodor can erase the disk you choose.</li>
+    <li>Write the Hodor file to an empty USB stick of 4 GB or more with <a href="https://etcher.balena.io">balenaEtcher</a>. This erases the stick.</li>
+    <li>Restart the computer with the stick in it, and open the boot menu. The key is often F12, F10 or Esc.</li>
+    <li>Choose the stick, then <b>Try Hodor without installing</b>. Check that the screen, Wi-Fi and sound work.</li>
+    <li>If you like it, restart and choose <b>Install Hodor</b>.</li>
+  </ol>
+  <p class="note">Hodor has not been tried on a real PC yet, only in virtual machines. Start with Try, and do not begin with a computer you depend on.</p>
+</section>
+
+<section id="setup">
+  <h2>The three setup pages</h2>
+  <figure><img src="img/start.jpg" alt="The start menu: Install Hodor, Try Hodor, Ghost mode" width="1280" height="800" loading="lazy"></figure>
+  <p>The first thing you see is the start menu. Press Enter on <b>Install Hodor</b>.</p>
+  <figure><img src="img/install.jpg" alt="The first setup page: Welcome to Hodor" width="1440" height="900" loading="lazy"></figure>
+  <ol class="steps">
+    <li><b>Keyboard and internet.</b> Pick your keyboard, and your Wi-Fi if there is one. In a virtual machine the internet works by itself.</li>
+    <li><b>You.</b> Your name and a password. You need this password to sign in and to update.</li>
+    <li><b>The disk.</b> Pick where Hodor goes. Here you can also turn on encryption.</li>
+  </ol>
+  <p>Then Hodor installs itself and asks you to restart. Sign in with your password, and the desktop is there.</p>
+  <p class="note">If you turn on encryption, write the passphrase down. Nobody can open the disk without it, and it cannot be reset.</p>
+</section>
+
+<section id="way">
+  <h2>Find your way</h2>
+  <figure><img src="img/desktop.jpg" alt="The desktop: top bar and dock" width="2000" height="1250" loading="lazy"></figure>
+  <table>
+    <tr><th>The wolf, top left</th><td>Change the look, update Hodor, and open Settings</td></tr>
+    <tr><th>The shield, top right</th><td>The privacy switch, and who uses your camera or microphone</td></tr>
+    <tr><th>The other icons, top right</th><td>Wi-Fi, sound, quick settings, the calendar, and power</td></tr>
+    <tr><th>The dock</th><td>Your favourite apps. The last button opens all apps.</td></tr>
+    <tr><th>All apps</th><td>Type to search. The Security button at the top shows the tools by subject.</td></tr>
+  </table>
+  <p>There are five looks: Wolf, Night, Frost, Ember and Dawn. Every window has buttons to close it, minimize it and make it fill the screen.</p>
+</section>
+
+<section id="apps">
+  <h2>Get and remove apps</h2>
+  <p>Open the terminal and type the name of the app. Hodor looks in Debian first, then in Flathub.</p>
+  <pre>hodor search paint
+hodor install gimp
+hodor remove gimp</pre>
+  <p>Do you only need something once? <code>hodor try gimp</code> gives you the app, and removes it again afterwards.</p>
+  <p>For Word, Excel and PowerPoint files, open one and Hodor offers to get LibreOffice. You can also run <code>hodor install office</code>.</p>
+  <p>Burp Suite, ZAP, Metasploit, Ghidra and a few others have a red <b>Get</b> button on the Security page. They come from the people who make them, so their own terms apply.</p>
+  <figure><img src="img/tools.jpg" alt="The Security page with its tools" width="1800" height="1125" loading="lazy"></figure>
+</section>
+
+<section id="update">
+  <h2>Update, and go back</h2>
+  <p>Hodor tells you when a new version is ready. You never have to download the big file again.</p>
+  <pre>hodor update</pre>
+  <p>This updates Hodor, Debian and all your apps together. Security updates also install by themselves in between.</p>
+  <h3>If an update breaks something</h3>
+  <p>Hodor makes a restore point before and after every change to its apps. List them, then go back to one:</p>
+  <pre>hodor snapshot list
+hodor rollback 12</pre>
+  <p>If Hodor does not start any more, press Esc once while the computer starts. Your restore points are in that menu. Your own files stay as they are in both cases.</p>
+  <p class="note">Restore points are on the same disk, so they are not a backup. Keep copies of important files somewhere else.</p>
+</section>
+
+<section id="private">
+  <h2>Privacy</h2>
+  <figure><img src="img/private.jpg" alt="The privacy switch" width="1300" height="870" loading="lazy"></figure>
+  <table>
+    <tr><th>Normal</th><td>Apps use the internet as usual.</td></tr>
+    <tr><th>Private</th><td>Every app goes through Tor. Pages load slower, and calls and games do not work.</td></tr>
+    <tr><th>Offline</th><td>Nothing goes in or out.</td></tr>
+  </table>
+  <h3>Open a file safely</h3>
+  <p>In Files, right-click a file and choose <b>Open safely</b>. The app that opens it sees only that one file, and has no internet, camera or microphone. The window has a blue top, so you can tell it apart.</p>
+  <h3>Ghost mode</h3>
+  <p>Choose Ghost mode in the start menu of the Hodor file. It runs without installing, sends everything through Tor, and forgets it all when you shut down. With 8 GB of memory you can choose <b>Ghost mode from memory</b> and take the USB stick out.</p>
+  <p class="note">Tor hides where you are. It does not hide who you are once you sign in to an account.</p>
+</section>
+
+<section id="lab">
+  <h2>Practice Lab</h2>
+  <figure><img src="img/lab.jpg" alt="A challenge next to its tool" width="1800" height="956" loading="lazy"></figure>
+  <p>Open <b>Practice Lab</b> from all apps, or run <code>hodor lab</code>. Press <b>Start the lab</b>, pick a challenge, and open the tool next to it. The answer always looks like <code>wolf{...}</code>.</p>
+  <table>
+    <tr><th>Easy</th><td>The forgotten door (Nmap), The careless postman (Wireshark), In without a password, Somebody else's money, Two dots (browser)</td></tr>
+    <tr><th>Medium</th><td>A wolf for one coin, Promote yourself (Burp Suite), Nobody will look here (ffuf), Your code on their page (browser), The shop's vault (sqlmap), Weak door, strong knock (Hydra)</td></tr>
+    <tr><th>Hard</th><td>The manager's password (John the Ripper), More than a ping (browser)</td></tr>
+  </table>
+  <p>The lab is closed off. Nothing in it can reach the internet, and nobody outside can reach it.</p>
+  <p class="note">Use these tools only on the lab, on computers that are yours, or where you have permission. Anywhere else it is a crime in most countries.</p>
+</section>
+
+<section id="keys">
+  <h2>Keyboard shortcuts</h2>
+  <p>You can do everything with the mouse. These are faster once you know them. The Windows key is Command on a Mac keyboard.</p>
+  <table class="keys">
+    <tr><th>Windows + Space</th><td>All apps</td></tr>
+    <tr><th>Windows + Enter</th><td>Terminal</td></tr>
+    <tr><th>Windows + E</th><td>Files</td></tr>
+    <tr><th>Windows + B</th><td>Tor Browser. Add Shift for Firefox.</td></tr>
+    <tr><th>Windows + C</th><td>What you copied before</td></tr>
+    <tr><th>Windows + ,</th><td>Settings</td></tr>
+    <tr><th>Windows + L</th><td>Lock the screen</td></tr>
+    <tr><th>Windows + Q</th><td>Close the window</td></tr>
+    <tr><th>Windows + Up or Down</th><td>Fill the screen, or minimize</td></tr>
+    <tr><th>Windows + Left or Right</th><td>Half of the screen</td></tr>
+    <tr><th>Windows + 1 to 5</th><td>Another workspace. Add Shift to send the window there.</td></tr>
+    <tr><th>Alt + Tab</th><td>Switch between open windows</td></tr>
+    <tr><th>Print Screen</th><td>Picture of a part of the screen</td></tr>
+    <tr><th>Ctrl + Shift + T</th><td>New tab in the terminal</td></tr>
+    <tr><th>Ctrl + Shift + D or E</th><td>Split the terminal beside or below</td></tr>
+    <tr><th>Windows + K</th><td>This list, in Hodor</td></tr>
+  </table>
+</section>
+
+<section id="commands">
+  <h2>All commands</h2>
+  <table class="keys">
+    <tr><th>hodor install &lt;app&gt;</th><td>Gets an app</td></tr>
+    <tr><th>hodor install office</th><td>LibreOffice, for Word, Excel and PowerPoint files</td></tr>
+    <tr><th>hodor remove &lt;app&gt;</th><td>Removes an app and its leftovers</td></tr>
+    <tr><th>hodor try &lt;app&gt;</th><td>Uses an app once</td></tr>
+    <tr><th>hodor search &lt;word&gt;</th><td>Looks for an app</td></tr>
+    <tr><th>hodor info &lt;app&gt;</th><td>Details about an app</td></tr>
+    <tr><th>hodor list</th><td>What you installed with hodor</td></tr>
+    <tr><th>hodor update</th><td>Updates the system and all apps</td></tr>
+    <tr><th>hodor version</th><td>Which Hodor this is</td></tr>
+    <tr><th>hodor tools</th><td>The security tools and how to start them</td></tr>
+    <tr><th>hodor lab</th><td>Opens the Practice Lab</td></tr>
+    <tr><th>hodor safe &lt;file&gt;</th><td>Opens a file in a sealed window</td></tr>
+    <tr><th>hodor check</th><td>Is this computer protected?</td></tr>
+    <tr><th>hodor perf</th><td>Memory and start-up time</td></tr>
+    <tr><th>hodor snapshot list</th><td>Your restore points</td></tr>
+    <tr><th>hodor rollback &lt;number&gt;</th><td>Goes back to a restore point</td></tr>
+    <tr><th>hodor setup save</th><td>Puts your apps and look in one file</td></tr>
+    <tr><th>hodor setup apply</th><td>Uses that file on another computer</td></tr>
+  </table>
+</section>
+
+<section id="help">
+  <h2>When something is wrong</h2>
+  <details><summary>The start menu comes back after installing</summary><p>The virtual machine still starts from the Hodor file. Shut it down, remove the file from its CD/DVD drive in the settings, and start it again.</p></details>
+  <details><summary>It is slow</summary><p>Check that the machine has 4 GB of memory and 2 or more processors. Take the right file as well: a Mac with an Apple chip needs the first one, and other computers need the second. Settings also has a smaller screen size, which helps in a virtual machine.</p></details>
+  <details><summary>The screen is black or looks broken</summary><p>Restart and choose <b>Try Hodor (safe graphics)</b> in the start menu.</p></details>
+  <details><summary>There is no internet</summary><p>Click the shield at the top right. If it says Offline, choose Normal. In Private, the first connection can take a minute.</p></details>
+  <details><summary>Copy and paste does not work</summary><p>It works in UTM and other apps that use QEMU. Make sure that sharing the clipboard is on in the settings of the machine. VirtualBox is not supported yet.</p></details>
+  <details><summary>The time is wrong</summary><p>Open the terminal and run <code>sudo timedatectl set-timezone America/Chicago</code>, with your own city.</p></details>
+  <details><summary>I forgot my password</summary><p>There is no way to look it up. If the disk is not encrypted, someone who knows Linux can set a new one. An encrypted disk stays closed without its passphrase.</p></details>
+  <details><summary>How do I check that my download is complete?</summary><p>Compare its SHA-256 with the one under the Download buttons. On a Mac, open the Terminal app, type <code>shasum -a 256</code> and a space, drag the file into the window, and press Enter.</p></details>
+  <details><summary>Is Hodor finished?</summary><p>No, this is an early release. It works well enough to use every day in a virtual machine, and it gets better with each update. Do not make it the only place for files you cannot lose.</p></details>
+</section>
+</main>
+</div>
+<footer><p>Made by <a href="/">Bryan Parreira</a>. <a href="./">Back to Hodor</a></p></footer>
+</body>
+</html>
