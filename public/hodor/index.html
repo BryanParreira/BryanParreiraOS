@@ -5,64 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hodor OS: a security operating system that feels good to use</title>
 <meta name="description" content="Hodor is a free operating system, built on Linux, for security work and everyday use. 75 security tools, a private mode and a safe place to practise.">
-<meta name="theme-color" content="#08090b">
+<meta name="theme-color" content="#0a0b0d">
 <meta property="og:title" content="Hodor OS">
 <meta property="og:description" content="A free operating system for security work and everyday use.">
 <meta property="og:image" content="https://bryanparreira.com/hodor/img/desktop.jpg">
 <link rel="icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<header class="hero">
+<header id="top">
   <nav>
-    <a class="mark" href="#top"><img src="img/icon.png" alt="" width="34" height="34">Hodor OS</a>
-    <span><a href="#apps">Apps</a><a href="#tools">Security tools</a><a href="#privacy">Privacy</a><a href="guide.html" class="keepit">Guide</a><a class="keepit" href="#download">Download</a></span>
+    <a class="mark" href="#top"><img src="img/icon.png" alt="" width="36" height="36">Hodor OS</a>
+    <span><a href="#look">Look inside</a><a href="#tools">Tools</a><a href="#lab">Practice Lab</a><a href="#privacy">Privacy</a><a class="keep" href="guide.html">Guide</a><a class="keep" href="#download">Download</a></span>
   </nav>
-  <div class="lead" id="top">
-    <h1>Hodor OS</h1>
-    <p>A complete, free operating system for learning and doing security, made to be nice to use all day.</p>
-    <a class="go" href="#download">Get Hodor</a>
+  <img class="wolf" src="img/wolf.webp" alt="" width="1613" height="1845" fetchpriority="high">
+  <h1><b>Hodor</b> <span>The operating system that guards you</span></h1>
+  <div class="lead">
+    <p>A complete, free system for learning and doing security. Private when you want it, and nice to use all day.</p>
+    <p class="buttons"><a class="go" href="#download">Get Hodor</a> <a class="more" href="#look">Look inside</a></p>
     <small id="now">Version 0.1, an early release</small>
   </div>
 </header>
 
 <main>
-<section id="download">
-  <h2>Choose your computer</h2>
-  <p class="under">Hodor is a whole operating system, like Windows, macOS or Kali Linux. Each kind of computer gets its own file. New to this? <a href="guide.html">The guide</a> takes you through it step by step.</p>
-  <div class="files">
-    <article data-kind="arm64">
-      <h3>Mac with an Apple chip</h3>
-      <p>For any virtual machine app on an M1 or newer.</p>
-      <p class="state">Checking</p>
-    </article>
-    <article data-kind="amd64">
-      <h3>Windows PC or Intel computer</h3>
-      <p>For any virtual machine app, or straight on the computer from a USB stick.</p>
-      <p class="state">Checking</p>
-    </article>
-    <article data-kind="raspi">
-      <h3>Raspberry Pi</h3>
-      <p>For a Raspberry Pi 4 or 3, on a memory card. Try it, it is new.</p>
-      <p class="state">Checking</p>
-    </article>
+<section id="look" class="steel">
+  <div class="top"><h2>Everything in its place</h2><p>These are real pictures of Hodor. Pick a part to see it.</p></div>
+  <div class="tour">
+    <figure id="see-desktop"><img src="img/s-desktop.webp" alt="The desktop with the wolf, the top bar and the dock" width="1920" height="1200"><figcaption><b>Desktop</b> A dock for your favourite apps, and nothing else in the way.</figcaption></figure>
+    <figure id="see-apps"><img src="img/s-apps.webp" alt="All apps on one page with a search field" width="1920" height="1200" loading="lazy"><figcaption><b>Apps</b> All of them on one page. Type a few letters and press Enter.</figcaption></figure>
+    <figure id="see-tools"><img src="img/s-tools.webp" alt="The security tools, sorted by subject" width="1920" height="1200" loading="lazy"><figcaption><b>Security tools</b> Sorted by what you want to do, each explained in one sentence.</figcaption></figure>
+    <figure id="see-terminal"><img src="img/s-terminal.webp" alt="The terminal with a coloured Nmap scan" width="1920" height="1200" loading="lazy"><figcaption><b>Terminal</b> Colours, suggestions while you type, tabs and split views.</figcaption></figure>
+    <figure id="see-private"><img src="img/s-private.webp" alt="The privacy switch in the top bar" width="1920" height="1200" loading="lazy"><figcaption><b>Privacy switch</b> Normal, private or offline, always one click away.</figcaption></figure>
+    <figure id="see-login"><img src="img/s-login.webp" alt="The login page with the clock and the wolf" width="1920" height="1200" loading="lazy"><figcaption><b>Sign in</b> The wolf keeps watch while you are away.</figcaption></figure>
   </div>
-  <p class="under" id="check" hidden>To check a file yourself, compare its SHA-256:</p>
-</section>
-
-<section id="inside">
-  <figure class="wide"><img src="img/desktop.jpg" alt="Hodor's desktop with the steel wolf and the dock" width="2000" height="1250"></figure>
-  <div class="facts">
-    <p><b>75</b> security tools, each with a plain explanation</p>
-    <p><b>13</b> challenges to learn on, inside your own computer</p>
-    <p><b>4 GB</b> of memory is enough to run it smoothly</p>
-    <p><b>1</b> command updates the system and every app</p>
-  </div>
-</section>
-
-<section id="apps">
-  <h2>The apps you need, and no filler</h2>
-  <p class="under">Everyday things are ready from the first start. Anything else is one command away, from Debian or Flathub.</p>
+  <h3 class="mid">Ready from the first start</h3>
   <ul class="apps">
     <li><img src="logos/files.png" alt="" width="64" height="64" loading="lazy"><b>Files</b><p>Your folders and drives</p></li>
     <li><img src="logos/tor.png" alt="" width="64" height="64" loading="lazy"><b>Tor Browser</b><p>The private browser, one click to get</p></li>
@@ -81,13 +58,11 @@
     <li><img src="logos/monitor.png" alt="" width="64" height="64" loading="lazy"><b>Monitor</b><p>What uses your computer</p></li>
     <li><img src="logos/btop.png" alt="" width="64" height="64" loading="lazy"><b>btop</b><p>The same, in the terminal</p></li>
   </ul>
-  <figure class="wide gap"><img src="img/apps.jpg" alt="The apps page with its search field" width="1800" height="1125" loading="lazy"></figure>
 </section>
 
 <section id="tools">
-  <h2>75 security tools, explained</h2>
-  <p class="under">Every tool says in one sentence what it does, and shows an example to start from. A few big ones, such as Burp Suite and Metasploit, come straight from their makers when you ask for them.</p>
-  <div class="kinds"><a href="#tools-web">Websites</a><a href="#tools-net">Networks</a><a href="#tools-info">Finding information</a><a href="#tools-break">Breaking in</a><a href="#tools-pass">Passwords</a><a href="#tools-wifi">Wi-Fi</a><a href="#tools-code">Taking programs apart</a><a href="#tools-files">Files and evidence</a><a href="#tools-shield">Protecting this computer</a></div>
+  <div class="top"><h2>75 tools, explained like a person would</h2><p>Every tool shows an example to start from. A few big ones, such as Burp Suite and Metasploit, come straight from their makers when you ask for them.</p></div>
+  <div class="pickers"><div class="kinds"><a href="#tools-web">Websites</a><a href="#tools-net">Networks</a><a href="#tools-info">Finding information</a><a href="#tools-break">Breaking in</a><a href="#tools-pass">Passwords</a><a href="#tools-wifi">Wi-Fi</a><a href="#tools-code">Taking programs apart</a><a href="#tools-files">Files and evidence</a><a href="#tools-shield">Protecting this computer</a></div><label class="find" hidden><span>Find a tool</span><input id="find" type="search" autocomplete="off" placeholder="passwords, Wi-Fi, Nmap"></label></div>
   <div class="all">
     <div class="group" id="tools-web"><h3>Websites</h3><ul>
       <li><img src="logos/burp.png" alt="" width="40" height="40" loading="lazy"><div><b>Burp Suite</b><i>One click to get</i><p>Shows and changes what a website sends</p></div></li>
@@ -182,58 +157,81 @@
       <li><img src="logos/group-shield.png" alt="" width="40" height="40" loading="lazy"><div><b>debsums</b><p>Checks that system files were not changed</p></div></li>
       <li><img src="logos/wg.png" alt="" width="40" height="40" loading="lazy"><div><b>WireGuard</b><p>A fast and modern VPN</p></div></li>
     </ul></div>
-  </div>
+  <p class="none" hidden>No tool matches that. Try a shorter word.</p></div>
 </section>
 
-<section id="lab">
-  <div class="pair first">
-    <div><h2>Practise on real targets</h2><p>The Practice Lab starts broken servers inside your own computer, closed off from the internet. Pick one of 13 challenges, open the tool it suggests, and find the answer.</p><p>You get hints when you are stuck, and an explanation of how to fix the problem once you solve it.</p></div>
-    <figure><img src="img/lab.jpg" alt="The Practice Lab next to an Nmap scan" width="1800" height="956" loading="lazy"></figure>
+<section id="lab" class="red">
+  <div class="words">
+    <h2>Break in. It is allowed here.</h2>
+    <p>The Practice Lab starts broken servers inside your own computer, closed off from the internet. Pick a challenge, open the tool it suggests, and find the answer.</p>
+    <p>Hints help when you are stuck. After you solve it, you learn how to fix the problem.</p>
   </div>
-</section>
-
-<section id="privacy">
-  <div class="pair flip first">
-    <div><h2>Go private from the top bar</h2><p>One switch sends every app through Tor, or takes the whole computer offline. It stays the way you set it, even after a restart.</p></div>
-    <figure><img src="img/private.jpg" alt="The privacy switch: Normal, Private and Offline" width="1300" height="870" loading="lazy"></figure>
-  </div>
-  <div class="safe">
-    <div><h3>Open safely</h3><p>Open a file you do not trust in a sealed window. It has no internet and cannot see your other files. What it does is erased when you close it.</p></div>
-    <div><h3>Who is watching</h3><p>A red light in the top bar shows when something uses your camera, microphone or screen.</p></div>
-    <div><h3>Ghost mode</h3><p>Start Hodor without installing it. Everything goes through Tor, and nothing is saved when you shut down.</p></div>
-    <div><h3>Encrypted disk</h3><p>One switch during the install locks the whole disk with a passphrase only you know.</p></div>
-    <div><h3>Protected from the start</h3><p>The firewall is on, apps are kept within limits, and security updates install by themselves.</p></div>
-    <div><h3>Go back in time</h3><p>Hodor saves a restore point around every change to its apps. If an update goes wrong, return to an earlier day.</p></div>
-  </div>
-</section>
-
-<section id="terminal">
-  <div class="pair first">
-    <div><h2>A terminal that helps you</h2><p>Colours for the tools you use most, suggestions while you type, tabs and split views. One short command does the everyday things.</p>
-      <dl><dt>hodor install gimp</dt><dd>gets an app</dd><dt>hodor update</dt><dd>updates everything</dd><dt>hodor tools</dt><dd>explains every tool</dd><dt>hodor check</dt><dd>checks your protection</dd></dl></div>
-    <figure><img src="img/terminal.jpg" alt="The terminal showing the security check" width="1600" height="1083" loading="lazy"></figure>
-  </div>
-</section>
-
-<section id="install">
-  <h2>Install Hodor</h2>
-  <p class="under">You can install it on a computer of its own, or in a virtual machine: a second computer in a window on the one you have. A Mac with an Apple chip always needs a virtual machine.</p>
-  <ol>
-    <li><h3>Download Hodor</h3><p>Click Download above. You get one file. Keep 25 GB or more free on your computer.</p></li>
-    <li><h3>Open your virtual machine app</h3><p>Use the one you like: <a href="https://mac.getutm.app">UTM</a>, VMware, Parallels, VirtualBox or <a href="https://github.com/BryanParreira/Orbit/releases">Orbit</a>. UTM is free.</p></li>
-    <li><h3>Make a new machine</h3><p>Choose Linux (Debian if it asks), and pick the file you downloaded. Give it 4 GB of memory.</p></li>
-    <li><h3>Follow three short pages</h3><p>Keyboard and internet, your name and password, and the disk. Then restart, and you are in.</p></li>
+  <img src="img/lab-close.webp" alt="A challenge in the Practice Lab next to an Nmap scan" width="1700" height="903" loading="lazy">
+  <ol class="games">
+    <li><b>The forgotten door</b><i>Nmap</i><p>The oldest computer has a door open that nobody remembers. Find it and knock.</p></li>
+    <li><b>A wolf for one coin</b><i>Burp Suite</i><p>You have 50 coins. The silver wolf costs 900. Buy it anyway.</p></li>
+    <li><b>The careless postman</b><i>Wireshark</i><p>Every few seconds a postman signs in. Listen, and get his password.</p></li>
+    <li><b>And 10 more</b><i>Easy to hard</i><p>Bank accounts, hidden folders, scrambled passwords and a server that trusts too much.</p></li>
   </ol>
 </section>
 
-<section class="last">
-  <h2>Need more detail?</h2>
-  <p class="under">The guide has the steps for a real computer and for each virtual machine, the keyboard shortcuts, every command, and answers for when something does not work.</p>
-  <a class="go" href="guide.html">Read the guide</a>
+<section id="privacy">
+  <div class="top"><h2>One switch decides who sees you</h2><p>It is in the top bar and works for every app. It stays the way you set it, even after a restart.</p></div>
+  <div class="route" data-now="private">
+    <div class="modes" role="group" aria-label="Privacy switch"><button data-mode="normal">Normal</button><button data-mode="private" aria-pressed="true">Private</button><button data-mode="offline">Offline</button></div>
+    <div class="way" aria-hidden="true"><div class="spot"><img src="img/icon.png" alt="" width="72" height="72"><b>You</b></div><div class="hops"><i></i><i></i><i></i></div><div class="spot"><svg viewBox="0 0 72 72" width="72" height="72"><circle cx="36" cy="36" r="34" fill="#8f98a5"/><path d="M36 2a34 34 0 0 1 0 68c12-9 18-21 18-34S48 11 36 2Z" fill="#6b7380"/><path d="M18 20c8-6 15-3 18 1s-2 8-7 9-5 8-11 6S11 25 18 20Zm20 20c6-3 14 0 13 6s-8 13-12 11-6-14-1-17Z" fill="#dfe3e9"/></svg><b>Website</b></div></div>
+    <p class="tell"><span data-for="normal">Apps use the internet as usual. The website sees the address of your home.</span><span data-for="private">Everything goes through three computers of the Tor network. The website cannot see where you are.</span><span data-for="offline">Nothing goes in or out, from any app.</span></p>
+  </div>
+  <div class="safe">
+    <div><h3>Open safely</h3><p>Open a file you do not trust in a sealed window. It has no internet and cannot see your other files.</p></div>
+    <div><h3>Who is watching</h3><p>A red light in the top bar shows when something uses your camera, microphone or screen.</p></div>
+    <div><h3>Ghost mode</h3><p>Start Hodor without installing it. Everything goes through Tor, and nothing is saved when you shut down.</p></div>
+    <div><h3>Encrypted disk</h3><p>One switch during the install on a PC or virtual machine locks the disk with a password only you know.</p></div>
+    <div><h3>Protected from the start</h3><p>The firewall is on, apps are kept within limits, and security updates install by themselves.</p></div>
+    <div><h3>Go back in time</h3><p>Hodor saves a restore point around every change to its apps. If one goes wrong, return to an earlier day.</p></div>
+  </div>
+</section>
+
+<section id="terminal" class="steel">
+  <div class="words"><h2>Short commands for the long jobs</h2><p>The terminal helps instead of testing your memory. These four do most of what you need.</p>
+    <dl><dt>hodor update</dt><dd>updates the system and every app</dd><dt>hodor install gimp</dt><dd>gets an app, from Debian or Flathub</dd><dt>hodor tools</dt><dd>explains every security tool</dd><dt>hodor check</dt><dd>looks at how well you are protected</dd></dl></div>
+  <img src="img/terminal.jpg" alt="The terminal showing the security check" width="1600" height="1083" loading="lazy">
+</section>
+
+<section id="download">
+  <div class="top"><h2>Choose your computer</h2><p>Each kind gets its own file. All of them are free, and <code>hodor update</code> keeps every one up to date.</p></div>
+  <div class="files">
+    <article data-kind="arm64">
+      <svg viewBox="0 0 320 190" aria-hidden="true"><path d="M58 18h204a10 10 0 0 1 10 10v124H48V28a10 10 0 0 1 10-10Z" fill="#c9ced6"/><path d="M56 26h208v120H56z" fill="#0a0b0d"/><path d="M264 26v120H150z" fill="#17191e"/><path d="M22 152h276l10 12a6 6 0 0 1-5 9H17a6 6 0 0 1-5-9Z" fill="#e6e9ed"/><path d="M17 173h286l5-5H12Z" fill="#8f97a3"/><path d="M132 152h56c0 5-4 8-8 8h-40c-4 0-8-3-8-8Z" fill="#a9b0bb"/><image href="img/icon.png" x="122" y="46" width="76" height="76"/></svg>
+      <h3>Mac with an Apple chip</h3>
+      <p>M1 or newer. Runs in any virtual machine app, such as UTM.</p>
+      <p class="state">Checking</p>
+    </article>
+    <article data-kind="amd64">
+      <svg viewBox="0 0 320 190" aria-hidden="true"><path d="M26 16h196a8 8 0 0 1 8 8v116H18V24a8 8 0 0 1 8-8Z" fill="#23262c"/><path d="M26 24h196v108H26z" fill="#0a0b0d"/><path d="M222 24v108H118z" fill="#17191e"/><path d="M106 140h36l5 28h-46Z" fill="#8f97a3"/><path d="M78 168h92v7H78z" fill="#c9ced6"/><path d="M246 30h56v145h-56z" fill="#2c3037"/><path d="M288 30h14v145h-14z" fill="#1b1e23"/><circle cx="267" cy="80" r="17" fill="#d63a30"/><circle cx="267" cy="80" r="10" fill="#0a0b0d"/><circle cx="267" cy="124" r="17" fill="#d63a30"/><circle cx="267" cy="124" r="10" fill="#0a0b0d"/><path d="M254 40h26v8h-26z" fill="#8f97a3"/><image href="img/icon.png" x="88" y="42" width="72" height="72"/></svg>
+      <h3>Windows PC or Intel computer</h3>
+      <p>Intel or AMD. Runs in a virtual machine, or on the computer itself from a USB stick.</p>
+      <p class="state">Checking</p>
+    </article>
+    <article data-kind="raspi">
+      <svg viewBox="0 0 320 190" aria-hidden="true"><rect x="38" y="22" width="232" height="146" rx="12" fill="#1f7a45"/><path d="M258 22a12 12 0 0 1 12 12v122a12 12 0 0 1-12 12H110Z" fill="#196639"/><g fill="#d9dde3"><rect x="238" y="34" width="46" height="34"/><rect x="238" y="76" width="46" height="34"/><rect x="232" y="120" width="52" height="38"/></g><g fill="#a5adb8"><rect x="276" y="34" width="8" height="34"/><rect x="276" y="76" width="8" height="34"/><rect x="276" y="120" width="8" height="38"/></g><rect x="112" y="66" width="60" height="60" rx="4" fill="#c9ced6"/><path d="M172 70v52a4 4 0 0 1-4 4h-52Z" fill="#a5adb8"/><rect x="66" y="78" width="32" height="36" fill="#14161a"/><rect x="60" y="30" width="150" height="14" fill="#14161a"/><g fill="#e2c15a"><path d="M64 33h4v3h-4zM64 39h4v3h-4z"/><path d="M71 33h4v3h-4zM71 39h4v3h-4z"/><path d="M79 33h4v3h-4zM79 39h4v3h-4z"/><path d="M86 33h4v3h-4zM86 39h4v3h-4z"/><path d="M93 33h4v3h-4zM93 39h4v3h-4z"/><path d="M100 33h4v3h-4zM100 39h4v3h-4z"/><path d="M108 33h4v3h-4zM108 39h4v3h-4z"/><path d="M115 33h4v3h-4zM115 39h4v3h-4z"/><path d="M122 33h4v3h-4zM122 39h4v3h-4z"/><path d="M130 33h4v3h-4zM130 39h4v3h-4z"/><path d="M137 33h4v3h-4zM137 39h4v3h-4z"/><path d="M144 33h4v3h-4zM144 39h4v3h-4z"/><path d="M152 33h4v3h-4zM152 39h4v3h-4z"/><path d="M159 33h4v3h-4zM159 39h4v3h-4z"/><path d="M166 33h4v3h-4zM166 39h4v3h-4z"/><path d="M174 33h4v3h-4zM174 39h4v3h-4z"/><path d="M181 33h4v3h-4zM181 39h4v3h-4z"/><path d="M188 33h4v3h-4zM188 39h4v3h-4z"/><path d="M195 33h4v3h-4zM195 39h4v3h-4z"/><path d="M203 33h4v3h-4zM203 39h4v3h-4z"/></g><rect x="58" y="154" width="26" height="18" fill="#d9dde3"/><rect x="104" y="150" width="36" height="22" fill="#d9dde3"/><circle cx="50" cy="34" r="5" fill="#0f4526"/><circle cx="50" cy="156" r="5" fill="#0f4526"/><circle cx="222" cy="156" r="5" fill="#0f4526"/><image href="img/icon.png" x="121" y="75" width="42" height="42"/></svg>
+      <h3>Raspberry Pi</h3>
+      <p>A Pi 4 or 3, started from a memory card. It is new and has not been tried on a real board yet.</p>
+      <p class="state">Checking</p>
+    </article>
+  </div>
+  <details id="check" hidden><summary>Check that a file arrived complete</summary><p>Compare its SHA-256 with this:</p></details>
+  <ol class="how">
+    <li><h3>Download it</h3><p>One file. Keep 25 GB or more free on your computer.</p></li>
+    <li><h3>Start from it</h3><p>Pick the file in <a href="https://mac.getutm.app">UTM</a>, VMware, Parallels, VirtualBox or <a href="https://github.com/BryanParreira/Orbit/releases">Orbit</a>. Or write it to a USB stick or memory card.</p></li>
+    <li><h3>Answer three short pages</h3><p>Keyboard and internet, your name and password, and your computer.</p></li>
+  </ol>
+  <p class="help"><a class="more" href="guide.html">Open the step by step guide</a></p>
 </section>
 </main>
 
 <footer>
+  <img src="img/wolf.webp" alt="" width="1613" height="1845" loading="lazy">
   <p>Made by <a href="/">Bryan Parreira</a>. Built on <a href="https://www.debian.org">Debian</a>, whose source code is at <a href="https://sources.debian.org">sources.debian.org</a>. Hodor is not part of Debian. Only test computers that are yours, or that you may test.</p>
   <p>App and tool names and logos belong to their makers. Many tool icons are drawn by <a href="https://gitlab.com/kalilinux/packages/kali-menu">Kali Linux</a> and used under GPL 3.</p>
 </footer>
