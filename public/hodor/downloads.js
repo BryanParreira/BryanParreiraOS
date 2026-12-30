@@ -15,10 +15,13 @@ function show(list) {
     state.replaceChildren(go);
     if (kind === "arm64") {
       document.getElementById("now").textContent = `Version ${got.version}, an early release`;
-      const check = document.getElementById("check");
-      check.querySelector("code").textContent = got.sha256;
-      check.hidden = false;
     }
+    const line = document.createElement("span"), code = document.createElement("code");
+    code.textContent = got.sha256;
+    line.append(card.querySelector("h3").textContent + " ", code);
+    const check = document.getElementById("check");
+    check.append(document.createElement("br"), line);
+    check.hidden = false;
   }
 }
 
